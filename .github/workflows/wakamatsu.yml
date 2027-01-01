@@ -1,0 +1,92 @@
+name: 若松公式データ収集
+on:
+  schedule:
+    - cron: '0 0 * * *'  # 9:00 JST 開催日当日のデータ取り
+    - cron: '0 14 * * *' # 23:00 JST 当日分の集計
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '対象日 YYYY-MM-DD（空欄なら日本時間の当日）'
+        required: false
+        type: string
+      race:
+        description: 'レース番号（空欄なら1〜12R）'
+        required: false
+        type: string
+      phase:
+        description: '収集モード'
+        type: choice
+        options: [live, prefetch, morning, archive, night]
+        default: live
+permissions:
+  contents: write
+concurrency:
+  group: wakamatsu-data-main
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # 待たされた回も最新のデータから始め、保存時の衝突を防ぐ
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 収集環境セットアップ
+        run: |
+          python -m pip install -r requirements.txt
+          if command -v google-chrome >/dev/null; then google-chrome --version; else python -m playwright install --with-deps chromium; fi
+      - name: 検証テスト
+        run: python -m unittest discover -s tests -v
+      - name: 若松公式・全国公式を取得
+        env:
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_PHASE: ${{ inputs.phase }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_RACE: ${{ inputs.race }}
+        run: |
+          set -euo pipefail
+          phase="${INPUT_PHASE:-live}"
+          # 自動実行は遅れることがあるため、日付をまたいでも対象日がずれないようにする
+          day=''
+          case "$EVENT_SCHEDULE" in
+            '0 0 * * *') phase=morning; day=$(TZ=Asia/Tokyo date -d '6 hours ago' +%F) ;;
+            '0 14 * * *') phase=archive; day=$(TZ=Asia/Tokyo date -d '12 hours ago' +%F) ;;
+          esac
+          if [ -z "$INPUT_DATE" ] && [ "$phase" = prefetch ] && [ -z "$day" ]; then day=$(TZ=Asia/Tokyo date -d tomorrow +%F); fi
+          INPUT_DATE="${INPUT_DATE:-$day}"
+          args=(--phase "$phase")
+          if [ -n "$INPUT_DATE" ]; then args+=(--date "$INPUT_DATE"); fi
+          if [ -n "$INPUT_RACE" ]; then args+=(--race "$INPUT_RACE"); fi
+          # 朝は、前の晩に間に合わなかった結果だけを先に取り直す
+          if [ "$EVENT_SCHEDULE" = '0 0 * * *' ]; then
+            last=$(TZ=Asia/Tokyo date -d "$day -1 day" +%F)
+            if [ -f "data/$last.json" ]; then python collector.py --phase archive --unfinished --date "$last" || echo '前日の取り直しは失敗'; fi
+          fi
+          python collector.py "${args[@]}"
+          # ミッドナイト開催の最終レースは締切が22時台になる。結果がまだのレースだけ待って取り直す
+          if [ "$EVENT_SCHEDULE" = '0 14 * * *' ]; then
+            for i in 1 2; do
+              if python collector.py --check-unfinished --date "$INPUT_DATE"; then break; fi
+              sleep 600
+              python collector.py --phase archive --unfinished --date "$INPUT_DATE"
+            done
+          fi
+      - name: 日次JSONを保存
+        if: always()
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for d in data stats; do if [ -d "$d" ]; then git add "$d"; fi; done
+          if ! git diff --cached --quiet; then
+            git commit -m '若松公式データ収集（JST）'
+            for i in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep 5
+            done
+            exit 1
+          fi
