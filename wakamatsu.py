@@ -232,9 +232,10 @@ def ranking(s):
 
 def times(s, entry):
     t=find_table(s,'チルト','展示タイム','まわり足','直線');names=('weight','tilt','exhibition_time','lap_time','turn_time','straight_time');out={n:{} for n in names+('weight_adjustment',)}
-    for k,v in blocks(t,lambda c:lane0(c) if len(c)==8 else None).items():
-        check(entry,k,v[0][1])
-        for n,c,lo,hi in zip(names,v[0][2:],(30,-2,5,20,3,3),(99,4,9,60,15,15)): out[n][k]=number(c.get_text(),lo,hi)
+    # 計測値がないときは右の3列が「表示するデータがありません」の1マスにまとまる
+    for k,v in blocks(t,lambda c:lane0(c) if 5<=len(c)<=8 else None).items():
+        check(entry,k,v[0][1]);c=v[0][2:]
+        for i,(n,lo,hi) in enumerate(zip(names,(30,-2,5,20,3,3),(99,4,9,60,15,15))): out[n][k]=number(c[i].get_text(),lo,hi) if i<len(c) else None
         out['weight_adjustment'][k]=(number(v[1][0].get_text(),0,20) or 0.0) if len(v)>1 and v[1] else None
     return out
 def parts(s, entry):

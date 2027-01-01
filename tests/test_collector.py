@@ -37,6 +37,9 @@ class Read(unittest.TestCase):
         s=W.soup(F.exhibition_page());v=W.times(s,self.e);self.assertEqual((v['exhibition_time']['1'],v['tilt']['1'],v['lap_time']['1'],v['turn_time']['2'],v['weight_adjustment']['1']),(6.8,-.5,None,5.51,0.0));self.assertEqual(W.parts(s,self.e)['3'],'リング×1')
         o,st,t,m=W.start_exhibition(s,self.e);self.assertEqual(o,list('123465'));self.assertEqual(st,{'1':.25,'2':.21,'3':.39,'4':'F.05','6':.14,'5':.22});self.assertEqual(t['4'],'D');self.assertEqual(m['1'],{'average_st':.15,'start_order':3.1})
         w,at=W.weather(s);self.assertEqual((w['direction'],w['wind'],at),('東(追い風)','3m','3R終了時点'))
+    def test_before_exhibition(self):
+        s=W.soup(F.waiting_page());v=W.times(s,self.e);self.assertEqual(set(v['exhibition_time'].values())|set(v['lap_time'].values()),{None});self.assertEqual(v['weight']['6'],52.8)
+        with self.assertRaises(ValueError): W.start_exhibition(s,self.e)
     def test_exhibition_without_scratched_boat(self):
         s=W.soup(F.exhibition_page(out=5));o,st,_,_=W.start_exhibition(s,self.e);self.assertEqual(o,list('12345'));self.assertEqual(len(st),5)
     def test_result(self):

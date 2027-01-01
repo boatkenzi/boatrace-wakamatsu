@@ -60,6 +60,9 @@ def exhibition_page(out=None,**k):
     line=''.join(f'<div><img><span>{a}</span><span>{b}</span></div>' for a,b in list(runs)[:len(order)])
     s=''.join(f'<tr>{td(j+1,i+1)}{name(i)}{td(".15","3.1")}'+(f'<td rowspan=6>{line}</td>' if not j else '')+'</tr>' for j,i in enumerate(order))
     return top(body=f'<table><tr>{th("枠","選手名","体重/調整","チルト","展示 タイム","一周","まわり足","直線")}</tr>{t}</table><table><tr>{th("枠","選手名","部品交換")}</tr>{p}</table><table><tr>{th("コース","枠","選手名","今節 平均ST","スタート順","SD・スタート展示・ST")}</tr>{s}</table><div>水面気象状況：3R終了時点</div>{WEATHER}',**k)
+def waiting_page(**k):
+    t=''.join(f'<tr><td>{i+1}</td>{name(i)}{td("52.8","0.0","-.--")}{"<td rowspan=12>表示するデータが<br>ありません</td>" if not i else ""}</tr><tr><td></td></tr>' for i in range(6))
+    return top(body=f'<table><tr>{th("枠","選手名","体重","チルト","展示 タイム","一周","まわり足","直線")}</tr><tr><th>調整</th></tr>{t}</table><p>更新までしばらくお待ちください。</p>',**k)
 def result_page(**k):
     o=[(1,'１','1\'48"5'),(0,'２','1\'50"3'),(2,'３','1\'51"6'),(3,'４','1\'52"7'),(4,'５',''),(5,'Ｆ','')];r=''
     for j,(i,f,t) in enumerate(o): r+=f'<tr><td>{f}</td><td>{i+1}</td><td><div><a href="{PROF}{P[i][1]}">{P[i][2]}</a><div>{t}</div></div></td>'+('<td rowspan=6><div>.07</div><div>.08<p>差 し</p></div><div>.05</div><div>.02</div><div>.05</div><div>F.01</div></td>' if not j else '')+'</tr>'
