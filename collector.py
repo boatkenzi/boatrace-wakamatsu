@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from itertools import permutations
 from pathlib import Path
 from urllib.parse import urlencode, urlparse, parse_qs
-import ability, extras, scoring, scratch, stats, wakamatsu, wind
+import ability, extras, form, scoring, scratch, stats, wakamatsu, wind
 
 JST=timezone(timedelta(hours=9))
 HOME='https://www.wmb.jp/sp/'
@@ -17,9 +17,10 @@ LATER=('meeting_st','exhibition_st','entry_order','exhibition_time','lap_time','
 VENUE_EARLY=('leg_evaluation','boat_rate','recent_national','recent_local')  # 芦屋にはない項目
 SCORE=('qualification_battle',)  # 公式の早見と得点率ランキングから計算する
 WIND=('venue_wind_stats','wind_match')  # 風と波ごとの若松の傾向。wind_matchは展示の風と突き合わせた結果
+FORM=('period_stats',)  # 期間ごとのコース別成績
 VENUE_LATER=('scratched','weight','expert_prediction')
 FREEZE={'comments','leg_evaluation'}
-ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+SCORE+WIND+VENUE_LATER
+ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+SCORE+WIND+FORM+VENUE_LATER
 # レース前に出る項目だけを集めるモード。prefetchは前日の先取りで、朝の値で更新できる。
 EARLY_PHASES=('prefetch','morning')
 OK=('verified','derived','backup')
@@ -146,7 +147,7 @@ def local_race(page, d, day, race, phase, src, daily, done, later=True):
             if all(x['lane_compatibility'] is None for x in v.values()): print(f'{race}R 能力指数のバーが読めない')
             return v
         put('ability',able,detail='若松公式の能力値・枠番相性・スタート力。値の空欄は公式で「－」の選手',status=lambda v:'verified' if all(x['lane_compatibility'] and x['start_power'] for x in v.values()) else 'partial')
-        if later: put('expert_prediction',lambda:wakamatsu.expert(q),detail='日刊スポーツ記者の直前予想。pit_hunter はピットハンター(ないレースは空)',status='verified')
+        if later: put('expert_prediction',lambda:wakamatsu.expert(q),detail='日刊スポーツ記者の直前予想の買い目だけ(文章は転載できないため保存しない)。pit_hunter はピットハンター(ないレースは空)',status='verified')
     if not later: return entry
     times=('exhibition_time','lap_time','turn_time','straight_time','tilt')
     def third(s,h): wakamatsu.times(s,entry);return s,h
@@ -425,7 +426,7 @@ def main():
                     if filled: print(f'{race}R Open APIで補完:',', '.join(filled))
             except Exception as e: print(f'{race}R 展示の予備: {str(e)[:180]}')
             set_ability(rec['fields'],index,a.phase)
-            set_wind(rec['fields'],breeze,a.phase);set_scratched(rec['fields'],a.phase)
+            set_wind(rec['fields'],breeze,a.phase);set_scratched(rec['fields'],a.phase);form.apply(rec['fields'],history,a.date,'20',a.phase,field,failure)
             try: extras.apply(rec['fields'],race,a.phase,src,venue,history,a.date,field)
             except Exception as e: print(f'{race}R 追加項目: {str(e)[:180]}')
             rec['attempts'].append({'at':now(),'phase':a.phase,'statuses':{k:v['status'] for k,v in new.items()}})

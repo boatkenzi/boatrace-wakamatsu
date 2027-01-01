@@ -667,8 +667,7 @@
                 "1=2<45",
                 "1-5<42"
               ],
-              "confidence": null,
-              "comment": "ともに機力好調の池永と岡村の争いは、池永にコース利あり。篠原が差して絡む"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -679,8 +678,7 @@
                 "4-1-5",
                 "1-2-4"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 1,
@@ -4821,8 +4819,7 @@
                 "1=4<23",
                 "1-3<24"
               ],
-              "confidence": null,
-              "comment": "動きは悪くない前田はインで逃げ可能。さばきなら柴田で差し切りは互角の狙い"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -4833,8 +4830,7 @@
                 "4-3-2",
                 "3-2-4"
               ],
-              "confidence": 65.0,
-              "comment": ""
+              "confidence": 65.0
             },
             "marks": {
               "1": 1,
@@ -8359,8 +8355,7 @@
                 "1=3<24",
                 "1-4<23"
               ],
-              "confidence": null,
-              "comment": "小林がコース有利に運ぶが、機力でリードは鐘ケ江で差して迫る。奥村割り込む"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -8371,8 +8366,7 @@
                 "1-6-4",
                 "6-3-1"
               ],
-              "confidence": 60.0,
-              "comment": ""
+              "confidence": 60.0
             },
             "marks": {
               "1": 1,
@@ -11956,8 +11950,7 @@
                 "4=5<12",
                 "4-2<15"
               ],
-              "confidence": null,
-              "comment": "S力上位の松村がまくり攻勢かける。柴田がインで応戦する。三原は展開突いて"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -11968,8 +11961,7 @@
                 "4-3-2",
                 "4-2-1"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 2,
@@ -15483,8 +15475,7 @@
                 "1=3<26",
                 "1-6<23"
               ],
-              "confidence": null,
-              "comment": "水摩がS踏み込んで主導権。今井が差し続く。機力上位は乙藤だがコースが遠い"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123465",
@@ -15495,8 +15486,7 @@
                 "2-6-1",
                 "6-1-2"
               ],
-              "confidence": 55.0,
-              "comment": ""
+              "confidence": 55.0
             },
             "marks": {
               "1": 1,
@@ -19018,8 +19008,7 @@
                 "1=4<25",
                 "1-5<24"
               ],
-              "confidence": null,
-              "comment": "機力にさばきでリードする小池がインなら逃げ十分。川原が差し続くが次位接戦"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -19030,8 +19019,7 @@
                 "1-6-2",
                 "1-2-4"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 1,
@@ -21897,9 +21885,7 @@
         "expert_prediction": {
           "status": "verified",
           "value": {
-            "headline": "",
             "focus": [],
-            "comment": "",
             "pit_hunter": {
               "focus": [
                 "1=4-2",
@@ -21908,9 +21894,6 @@
                 "1-2-3",
                 "1-2-4",
                 "1-2-6"
-              ],
-              "text": [
-                "1小池礼乃がイン押し切る"
               ]
             }
           },
@@ -23175,8 +23158,7 @@
                 "1=4<23",
                 "1-3<24"
               ],
-              "confidence": null,
-              "comment": "カマシ手薄の組み合わせで、富永にとっては逃げやすい。松井と森清で2着争い"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -23187,8 +23169,7 @@
                 "1-2-5",
                 "1-5-4"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 1,
@@ -26753,8 +26734,7 @@
                 "1=5<32",
                 "1-2<35"
               ],
-              "confidence": null,
-              "comment": "ぴりっとしない益田だがインで踏ん張りどころ。機力なら山田上位でまくり互角"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -26765,8 +26745,7 @@
                 "3-1-5",
                 "1-2-3"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 1,
@@ -30126,8 +30105,7 @@
                 "1=5<42",
                 "1-2<45"
               ],
-              "confidence": null,
-              "comment": "出足は不安定な篠原だが4日目から上向きで逃げに期待。カドから水摩強襲する"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -30138,8 +30116,7 @@
                 "4-1-2",
                 "1-3-4"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 1,
@@ -33798,8 +33775,7 @@
                 "1=5<23",
                 "1-3<25"
               ],
-              "confidence": null,
-              "comment": "機力は平凡ながらS力がある松村の逃げ中心。柴田が差して追走。池永は伸びる"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -33810,8 +33786,7 @@
                 "1-6-2",
                 "1-2-5"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 1,
@@ -37467,8 +37442,7 @@
                 "1=3<24",
                 "1-4<23"
               ],
-              "confidence": null,
-              "comment": "行き足がいい岡村は互角のSなら振り切れる。乙藤差して迫る。小池も機力好調"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -37479,8 +37453,7 @@
                 "4-5-1",
                 "5-1-4"
               ],
-              "confidence": 55.0,
-              "comment": ""
+              "confidence": 55.0
             },
             "marks": {
               "1": 1,
@@ -41119,8 +41092,7 @@
                 "1=4<32",
                 "1-2<34"
               ],
-              "confidence": null,
-              "comment": "機力にSと安定の里岡がインから速攻を決める。リズムアップの竹井が肉薄する"
+              "confidence": null
             },
             "jlc_data": {
               "entry": "123456",
@@ -41131,8 +41103,7 @@
                 "3-1-4",
                 "1-5-3"
               ],
-              "confidence": 85.0,
-              "comment": ""
+              "confidence": 85.0
             },
             "marks": {
               "1": 1,

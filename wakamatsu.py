@@ -187,7 +187,7 @@ def prediction(s):
         h=next((x for x in s.find_all(['h2','h3','h4']) if tight(x)==word),None);t=h.find_next('table') if h else None
         if t is None: continue
         d=labelled(t);conf=d.get('信頼度')
-        out[key]={'entry':tight(d.get('進入')),'focus':focus(d['フォーカス']) if d.get('フォーカス') else [],'confidence':number(conf.get_text(),0,100) if conf else None,'comment':text(d.get('コメント'))}
+        out[key]={'entry':tight(d.get('進入')),'focus':focus(d['フォーカス']) if d.get('フォーカス') else [],'confidence':number(conf.get_text(),0,100) if conf else None}
     if not any(v['focus'] for v in out.values()): raise ValueError('予想がない')
     return out
 def motor_history(s, entry):
@@ -211,16 +211,16 @@ def ability_rows(s, entry):
         out[k]={'index':number(c[2].get_text(),0,100),**bars}
     return need(out,'能力指数')
 def expert(s):
-    """オリジナル直前予想(日刊スポーツ記者)とピットハンター"""
+    """オリジナル直前予想(日刊スポーツ記者)とピットハンター。転載できないので文章は返さず、買い目だけにする。"""
     def box(word):
         t=next((t for t in s.find_all('table') if head(t).startswith(word)),None)
         if t is None: return None
         ps=[text(p) for p in t.find_all('p') if text(p) and '提供' not in text(p)]
         if any('お待ちください' in p for p in ps): return None
-        f=focus(t);return {'focus':f,'text':ps} if f else None
+        f=focus(t);return {'focus':f} if f else None
     a,b=box('直前予想'),box('かっぱくんのピットハンター')
     if not a and not b: raise ValueError('更新待ち: 直前予想')
-    return {'headline':a['text'][0] if a and a['text'] else '','focus':a['focus'] if a else [],'comment':' '.join(a['text'][1:]) if a else '','pit_hunter':b}
+    return {'focus':a['focus'] if a else [],'pit_hunter':b}
 def ranking(s):
     """得点率ランキング -> {登録番号: {rate, rank, total, starts}}, 集計時点の表示"""
     t=find_table(s,'得点率','減点','出走回数');out={}

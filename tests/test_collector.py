@@ -28,11 +28,11 @@ class Read(unittest.TestCase):
     def test_score(self):
         r,p=W.score(self.s,self.e);self.assertEqual(r['2'],{'rate':8.6,'rank':1,'early_race':'10R'});self.assertEqual(p['1'][0],{'finish':1,'points':10,'rate':4.83});self.assertEqual(scoring.standing(3.8,p['1']),(5,19));self.assertEqual(scoring.standing(1.25,p['6']),(4,5))
     def test_prediction(self):
-        v=W.prediction(self.s);self.assertEqual(v['reporter'],{'entry':'123/456','focus':['3=4<21','3-1<42'],'confidence':None,'comment':'新開がまくる。'});self.assertEqual((v['jlc_data']['focus'],v['jlc_data']['confidence']),(['2-3-4','2-4-3'],80))
+        v=W.prediction(self.s);self.assertEqual(v['reporter'],{'entry':'123/456','focus':['3=4<21','3-1<42'],'confidence':None});self.assertEqual((v['jlc_data']['focus'],v['jlc_data']['confidence']),(['2-3-4','2-4-3'],80))
     def test_forecast(self):
         s=W.soup(F.forecast_page());a=W.ability_rows(s,self.e);self.assertEqual(a['3'],{'index':68,'lane_compatibility':{'filled':3,'max':5},'start_power':{'filled':5,'max':8}});self.assertIsNone(a['6']['index'])
         self.assertEqual(W.motor_history(s,self.e)['1'],[{'motor_no':40,'meeting':'前節','racer':'中澤和志','results':'1242'},{'motor_no':40,'meeting':'2節前','racer':'北川潤二','results':'2224'}])
-        x=W.expert(s);self.assertEqual((x['headline'],x['focus'],x['comment'],x['pit_hunter']),('新開が俊敏に攻める',['3=1-245','3-4=125'],'三原が先マイを決める。',None))
+        x=W.expert(s);self.assertEqual(x,{'focus':['3=1-245','3-4=125'],'pit_hunter':None})
     def test_exhibition(self):
         s=W.soup(F.exhibition_page());v=W.times(s,self.e);self.assertEqual((v['exhibition_time']['1'],v['tilt']['1'],v['lap_time']['1'],v['turn_time']['2'],v['weight_adjustment']['1']),(6.8,-.5,None,5.51,0.0));self.assertEqual(W.parts(s,self.e)['3'],'リング×1')
         o,st,t,m=W.start_exhibition(s,self.e);self.assertEqual(o,list('123465'));self.assertEqual(st,{'1':.25,'2':.21,'3':.39,'4':'F.05','6':.14,'5':.22});self.assertEqual(t['4'],'D');self.assertEqual(m['1'],{'average_st':.15,'start_order':3.1})
@@ -67,5 +67,15 @@ class Rules(unittest.TestCase):
         b=scoring.battle(4,{4:reg},{4:r},{4:p},points,True,False)['boats'];self.assertEqual(b['2']['label'],'安全圏');self.assertEqual(b['1']['label'],'届かない')
         points={str(i):{'rate':4.3} for i in range(40)};b=scoring.battle(4,{4:reg},{4:r},{4:p},points,True,False)['boats'];self.assertEqual((b['1']['label'],b['1']['condition'],b['1']['needed_points']),('勝負駆け','2着以内',7))
         r['6']['rate']=None;p['6']=[{**x,'rate':None} for x in p['6']];self.assertEqual(scoring.battle(4,{4:reg},{4:r},{4:p},points,True,False)['boats']['6']['label'],'対象外')
+
+class Form(unittest.TestCase):
+    def test_period_stats(self):
+        import form
+        row=lambda d,v,t,a,b:[d,v,'1',t,f'4001:{a}',f'4002:{b}','4003:3:0.20','','','']
+        rows=[row('2026-12-20','21','逃げ','1:0.10','2:0.15'),row('2026-10-20','24','差し','2:0.20','1:0.10'),row('2026-10-21','24','まくり','F:F.01','K:'),row('2026-12-31','21','逃げ','1:0.10','2:0.15')]
+        e={str(i):{'registration':str(4000+i)} for i in range(1,7)};t=form.table(rows,e,'2026-12-31','21')
+        a=t['1'];self.assertEqual((a['1か月']['starts'],a['1か月']['escape_rate'],a['3か月']['starts'],a['3か月']['fl'],a['3か月']['escape_rate'],a['3か月']['lost_to']),(1,100.0,2,1,50.0,{'差し':50.0}))
+        b=t['2']['3か月'];self.assertEqual((b['starts'],b['win_rate'],b['let_inner_escape_rate'],b['average_st'],b['st_rank']),(2,50.0,50.0,.125,1.5));self.assertEqual(t['2']['当地1年']['starts'],1)
+        self.assertEqual(form.table(rows,e,'2026-12-31','21',list('213456'))['1']['1年']['starts'],0);self.assertEqual(t['6']['1年']['win_rate'],None)
 
 if __name__=='__main__': unittest.main()
