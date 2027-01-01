@@ -260,7 +260,7 @@ def start_exhibition(s, entry):
 def weather(s):
     t=find_table(s,'天候','風向','風速');d=labelled(t);v={k:text(d.get(w)) for k,w in (('weather','天候'),('direction','風向'),('wind','風速'),('wave','波高'),('air_temp','気温'),('water_temp','水温'))}
     if any(x in ('','-','--') for x in v.values()): raise ValueError('気象がない')
-    v['direction']=compact(v['direction']);m=re.search(r'水面気象状況:?(\S{1,12}?時点)',compact(s.get_text()));label=m[1] if m else '時点不明'
+    v['direction']=compact(v['direction']);m=re.search(r'水面気象状況:?(\S{1,12}?(?:時点|現在))',compact(s.get_text()));label=m[1] if m else '時点不明'
     return v,label
 def result(s, entry):
     t=find_table(s,'着','枠','選手名タイム');out={};tech='';starts=[]

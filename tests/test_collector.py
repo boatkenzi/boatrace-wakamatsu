@@ -57,6 +57,8 @@ class Rules(unittest.TestCase):
     def test_wind_label_conflict(self):
         t={'全体':{'races':500,'course1_range':[40,50],'win_rates':{'1':45.0}}};self.assertEqual(wind.match(t,{'direction':'東(追い風)','wind':'3m'})['relation'],'追い風')
         with self.assertRaises(ValueError): wind.match(t,{'direction':'東(向い風)','wind':'3m'})
+    def test_weather_time(self):
+        self.assertTrue(C.before_race('3R終了時点',4,'締切'));self.assertFalse(C.before_race('4R終了時点',4,'締切'));self.assertTrue(C.before_race('16:24現在',5,'17:19'));self.assertFalse(C.before_race('16:24現在',5,'締切'));self.assertFalse(C.before_race('時点不明',5,'17:19'))
     def test_scratched(self):
         odds={c:(None if '6' in c else 10.0) for c in C.COMBOS};f={'exhibition_time':{'value':{**{k:6.8 for k in '12345'},'6':None},'status':'partial'},'odds':{'value':{'combinations':odds},'source':'x'},'entry_order':{'value':list('12345'),'status':'partial'}}
         C.set_scratched(f,'live');self.assertEqual(f['scratched']['value'],['6']);self.assertEqual(f['entry_order']['status'],'verified');self.assertEqual(f['exhibition_time']['status'],'verified')

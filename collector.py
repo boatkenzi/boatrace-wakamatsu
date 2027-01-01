@@ -96,6 +96,13 @@ def day_sources(page, day):
 def ranking(page):
     page.goto(RANKING,wait_until='load',timeout=30000);return wakamatsu.ranking(wakamatsu.soup(page.content()))
 
+def before_race(at, race, closed):
+    """気象の時点「3R終了時点」「16:24現在」が、対象レースより前と言えるか"""
+    m=re.search(r'(\d{1,2})R',at)
+    if m: return int(m[1])<race
+    t=re.search(r'(\d{1,2}):(\d{2})現在',at);e=re.fullmatch(r'(\d{1,2}):(\d{2})',closed)
+    return '展示' in at or bool(t and e and (int(t[1]),int(t[2]))<(int(e[1]),int(e[2])))
+
 def local_race(page, d, day, race, phase, src, daily, done, later=True):
     """出走表とレース予想のタブ。doneの項目は取り直さない。later のときは直前情報も読む。"""
     official=(src['program'] or {}).get(str(race));label=daily['label']
@@ -148,7 +155,9 @@ def local_race(page, d, day, race, phase, src, daily, done, later=True):
     flags='・'.join(w for w,on in (('安定板使用',h['stabilizer']),('周回短縮',h['short'])) if on);v=wakamatsu.times(x,entry)
     if not any(v['exhibition_time'].values()): failure(d,list(times),HOME,phase,'展示前')
     else:
-        for n in times: field(d,n,v[n],HOME,phase,detail=flags or None,status=full(v[n]))
+        for n in times:
+            if any(x is not None for x in v[n].values()): field(d,n,v[n],HOME,phase,detail=flags or None,status=full(v[n]))
+            else: failure(d,[n],HOME,phase,'公式で計測値なし'+(f'({flags})' if flags else ''))
         field(d,'weight',{k:{'weight':v['weight'][k],'weight_adjustment':v['weight_adjustment'][k]} for k in LANES},HOME,phase,detail='体重と調整重量(kg)',status=full(v['weight']))
         put('parts',lambda:wakamatsu.parts(x,entry))
     try:
@@ -158,7 +167,7 @@ def local_race(page, d, day, race, phase, src, daily, done, later=True):
         field(d,'start_exhibition_evaluation',{'order':order,'st':starts,'start_type':types,'method':'official measured data only; no invented grade'},HOME,phase,status='derived' if state=='verified' else 'partial')
     except Exception as e: failure(d,['meeting_st','entry_order','exhibition_st','start_exhibition_evaluation'],HOME,phase,e)
     try:
-        w,at=wakamatsu.weather(x);m=re.search(r'(\d{1,2})R',at);ok='展示' in at or (m and int(m[1])<race)
+        w,at=wakamatsu.weather(x);ok=before_race(at,race,h['closed_at'])
         field(d,'exhibition_weather',w,HOME,phase,detail=f'公式の直前情報の気象。{at}'+('' if ok else '。展示のときの値と確認できないため、風の傾向には使わない')+(f'。{flags}' if flags else ''),status='verified' if ok else 'partial')
     except Exception as e: failure(d,['exhibition_weather'],HOME,phase,e)
     return entry
