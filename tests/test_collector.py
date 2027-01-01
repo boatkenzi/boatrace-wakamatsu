@@ -13,7 +13,7 @@ class Read(unittest.TestCase):
         h=W.heading(W.soup(F.top(race='10',day='最終日',title='一般戦',flags='<span>安定板使用</span><span>周回短縮</span>')));self.assertEqual((h['race'],h['day'],h['title'],h['stabilizer'],h['short']),(10,'最終日','一般戦',True,True))
     def test_roster(self):
         self.assertEqual(self.e['2'],{'registration':'4451','name':'松崎祐太郎','grade':'A2','branch':'福岡','birthplace':'宮崎','age':39,'early_race':'10R'})
-        self.assertEqual(self.r['1'],{'average_st':.18,'national_win':3.85,'national_2rate':16.4,'local_win':4.64,'local_2rate':27.2,'f_l':''});self.assertIsNone(self.r['6']['average_st'])
+        self.assertEqual(self.r['1'],{'average_st':.18,'national_win':3.85,'national_2rate':16.4,'local_win':4.64,'local_2rate':27.2,'f_l':''});self.assertIsNone(self.r['6']['average_st']);self.assertEqual(self.m['2'],2)
     def test_motor(self):
         m,b,c,t,l,_=W.motor(self.s,self.e);self.assertEqual(m['1'],{'no':47,'two_rate':70.5});self.assertEqual(b['4'],{'no':71,'two_rate':42.3});self.assertEqual(c['5'],'ペラをたたく。');self.assertEqual(l['1'],{'出足':'○','伸び足':'○','回り足':'△'})
     def test_meeting_keeps_only_earlier_races(self):

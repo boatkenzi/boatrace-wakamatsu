@@ -85,7 +85,8 @@ def person(c):
     name=tight(a);branch=b[1][b[1].rfind(name)+len(name):] if name in b[1] else b[1]
     return {'registration':PROFILE.search(a['href'])[1],'name':name,'grade':g[1],'branch':branch,'birthplace':b[2],'age':int(b[3])}
 def mark(c):
-    i=c.find('img');return compact(i.get('alt')) or (i.get('src') or '').split('/')[-1].split('?')[0] if i else ''
+    """印の画像 icon_1.png 〜 -> 印の順(1が本命)。印なしは None"""
+    i=c.find('img');m=re.search(r'icon_(\d)\.',(i.get('src') or '') if i else '');return int(m[1]) if m else None
 def roster(s):
     t=find_table(s,'記者印','級別/登録番号','全国','当地','早見');entry={};racers={};marks={}
     for k,(a,b) in ((k,v[:2]) for k,v in blocks(t,lambda c:tight(c[1]) if len(c)==8 else None).items()):

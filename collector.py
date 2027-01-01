@@ -117,7 +117,7 @@ def local_race(page, d, day, race, phase, src, daily, done, later=True):
     put('comments',lambda:base,detail='前日コメント',status=lambda v:'verified' if all(v.values()) else 'partial')
     put('leg_evaluation',lambda:legs,detail='公式のモーター評価(出足・伸び足・回り足)',status=lambda v:'verified' if all(all(x.values()) for x in v.values()) else 'partial')
     put('meeting_results',lambda:wakamatsu.meeting(s,entry,daily['days'],day,race),detail='対象レースより前の結果だけを保存')
-    put('reporter_prediction',lambda:{**wakamatsu.prediction(s),'marks':marks,'jlc_marks':jlc},detail='前日の記者予想とJLCデータ予想')
+    put('reporter_prediction',lambda:{**wakamatsu.prediction(s),'marks':marks,'jlc_marks':jlc},detail='前日の記者予想とJLCデータ予想。marks は印の順で1が本命')
     def course():
         v,span=wakamatsu.course_stats(s,entry);return v
     put('course_stats',course,detail='進入コース別の全国成績。率は着回数から計算',status='verified')
@@ -158,8 +158,8 @@ def local_race(page, d, day, race, phase, src, daily, done, later=True):
         field(d,'start_exhibition_evaluation',{'order':order,'st':starts,'start_type':types,'method':'official measured data only; no invented grade'},HOME,phase,status='derived' if state=='verified' else 'partial')
     except Exception as e: failure(d,['meeting_st','entry_order','exhibition_st','start_exhibition_evaluation'],HOME,phase,e)
     try:
-        w,at=wakamatsu.weather(x);m=re.search(r'(\d{1,2})R',at);ok='展示' in at or (m and int(m[1]) in (race-1,race))
-        field(d,'exhibition_weather',w,HOME,phase,detail=f'公式の直前情報の気象。{at}'+(f'。{flags}' if flags else ''),status='verified' if ok else 'partial')
+        w,at=wakamatsu.weather(x);m=re.search(r'(\d{1,2})R',at);ok='展示' in at or (m and int(m[1])<race)
+        field(d,'exhibition_weather',w,HOME,phase,detail=f'公式の直前情報の気象。{at}'+('' if ok else '。展示のときの値と確認できないため、風の傾向には使わない')+(f'。{flags}' if flags else ''),status='verified' if ok else 'partial')
     except Exception as e: failure(d,['exhibition_weather'],HOME,phase,e)
     return entry
 
@@ -338,7 +338,7 @@ def set_wind(f, table, phase):
     if not table: failure(f,WIND,stats.OD2,phase,'風と波の記録がない');return
     field(f,'venue_wind_stats',table,stats.OD2,phase,detail='公式競走成績から自作集計。対象日より前の過去365日。風と波は各レースの公式記録',status='derived')
     w=f.get('exhibition_weather') or {}
-    if not w.get('value'): failure(f,['wind_match'],stats.OD2,phase,'展示前のため未確定');return
+    if w.get('status') not in OK or not w.get('value'): failure(f,['wind_match'],stats.OD2,phase,'展示のときの気象が未確定');return
     try: field(f,'wind_match',wind.match(table,w['value']),stats.OD2,phase,detail='展示時の風(レース中の風ではない)に合う過去の傾向。course1_range は1コース1着率の95%区間',status='derived')
     except (ValueError,KeyError) as e: failure(f,['wind_match'],stats.OD2,phase,e)
 

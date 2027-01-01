@@ -14,7 +14,7 @@ def top(race='4',day='４日目',title='予選',flags='',body=''):
     return f'<html><body><div><div>一般</div><div>{day}</div></div>{days}<ul><ul>{tabs}</ul></ul><ul>{races}</ul><div>{flags}<div><span>{race}R</span><span>{title}</span></div><dl><dt>締切時刻</dt><dd>締切</dd></dl></div>{body}</body></html>'
 def rosters():
     r='';S=[('','.18','3.85','4.64','','16.4','27.2'),('','.16','6.18','6.10','10R','42.1','42.8'),('','.15','7.04','6.93','11R','46.7','46.3'),('','.15','6.13','5.52','9R','42.3','35.3'),('','.15','5.02','5.87','','29.5','40.0'),('F1','.00','1.65','1.13','8R','2.9','0.0')]
-    for i,x in enumerate(S): r+=f'<tbody><tr><td><img src="/img/m{i}.png"></td><td>{i+1}</td>{prof(i)}{td(*x[:5])}</tr><tr>{td(*x[5:])}</tr></tbody>'
+    for i,x in enumerate(S): r+=f'<tbody><tr><td><img src="/img/icon_{i+1}.png"></td><td>{i+1}</td>{prof(i)}{td(*x[:5])}</tr><tr>{td(*x[5:])}</tr></tbody>'
     f='<table><tr><th>進入</th></tr><tr><td>１ ２ ３ / ４ ５ ６</td></tr><tr><th>フォーカス</th></tr><tr><td><table><tr><th>３ = ４ &lt;</th><th>２ １</th></tr></table><table><tr><th>３ ー １ &lt;</th><th>４ ２</th></tr></table></td></tr><tr><th>コメント</th></tr><tr><td>新開がまくる。</td></tr></table>'
     return f'<table><thead><tr><th>記<br>者<br>印</th><th>枠</th><th>{WHO}</th>{th("F<br>L","平均<br>ST","全国","当地","早見")}</tr><tr><th>勝率<br>2連対率</th></tr></thead>{r}</table><h4>前日記者予想</h4>{f}'
 def motors():
