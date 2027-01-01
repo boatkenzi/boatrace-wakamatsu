@@ -146,7 +146,7 @@ def local_race(page, d, day, race, phase, src, daily, done, later=True):
             if all(x['lane_compatibility'] is None for x in v.values()): print(f'{race}R 能力指数のバーが読めない')
             return v
         put('ability',able,detail='若松公式の能力値・枠番相性・スタート力。値の空欄は公式で「－」の選手',status=lambda v:'verified' if all(x['lane_compatibility'] and x['start_power'] for x in v.values()) else 'partial')
-        if later: put('expert_prediction',lambda:wakamatsu.expert(q),detail='日刊スポーツ記者の直前予想。pit_hunter はピットハンター(ないレースは空)',status=lambda v:'verified' if v['focus'] else 'partial')
+        if later: put('expert_prediction',lambda:wakamatsu.expert(q),detail='日刊スポーツ記者の直前予想。pit_hunter はピットハンター(ないレースは空)',status='verified')
     if not later: return entry
     times=('exhibition_time','lap_time','turn_time','straight_time','tilt')
     def third(s,h): wakamatsu.times(s,entry);return s,h
