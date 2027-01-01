@@ -1,0 +1,4049 @@
+{
+  "schema": 1,
+  "venue": "若松",
+  "venue_code": "20",
+  "date": "2026-12-30",
+  "races": {
+    "1": {
+      "fields": {
+        "entry": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "registration": "5398",
+              "name": "鐘ヶ江真司",
+              "grade": "B1",
+              "branch": "福岡",
+              "birthplace": "福岡",
+              "age": 24,
+              "early_race": "9R"
+            },
+            "2": {
+              "registration": "4864",
+              "name": "小川日紀太",
+              "grade": "B1",
+              "branch": "福岡",
+              "birthplace": "宮崎",
+              "age": 37,
+              "early_race": "10R"
+            },
+            "3": {
+              "registration": "5358",
+              "name": "増本杏珠",
+              "grade": "B2",
+              "branch": "福岡",
+              "birthplace": "福岡",
+              "age": 21,
+              "early_race": "8R"
+            },
+            "4": {
+              "registration": "4697",
+              "name": "國弘翔平",
+              "grade": "B1",
+              "branch": "福岡",
+              "birthplace": "福岡",
+              "age": 40,
+              "early_race": ""
+            },
+            "5": {
+              "registration": "5198",
+              "name": "奥村明日香",
+              "grade": "B1",
+              "branch": "福岡",
+              "birthplace": "福岡",
+              "age": 25,
+              "early_race": "12R"
+            },
+            "6": {
+              "registration": "5492",
+              "name": "松永隼ノ助",
+              "grade": "B2",
+              "branch": "福岡",
+              "birthplace": "福岡",
+              "age": 20,
+              "early_race": "7R"
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "公式番組表と登録番号を照合済み"
+        },
+        "racer_stats": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "average_st": 0.19,
+              "national_win": 3.61,
+              "national_2rate": 14.8,
+              "local_win": 3.36,
+              "local_2rate": 11.9,
+              "f_l": ""
+            },
+            "2": {
+              "average_st": 0.17,
+              "national_win": 4.06,
+              "national_2rate": 18.8,
+              "local_win": 3.71,
+              "local_2rate": 14.2,
+              "f_l": ""
+            },
+            "3": {
+              "average_st": 0.21,
+              "national_win": 3.35,
+              "national_2rate": 10.0,
+              "local_win": 2.54,
+              "local_2rate": 5.1,
+              "f_l": ""
+            },
+            "4": {
+              "average_st": 0.17,
+              "national_win": 4.56,
+              "national_2rate": 22.5,
+              "local_win": 4.38,
+              "local_2rate": 23.4,
+              "f_l": ""
+            },
+            "5": {
+              "average_st": 0.2,
+              "national_win": 5.9,
+              "national_2rate": 39.3,
+              "local_win": 5.05,
+              "local_2rate": 32.3,
+              "f_l": ""
+            },
+            "6": {
+              "average_st": null,
+              "national_win": 1.56,
+              "national_2rate": 4.0,
+              "local_win": 0.0,
+              "local_2rate": 0.0,
+              "f_l": "F1"
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "平均STの空欄は、公式で .00 と出る(集計できる出走がない)選手"
+        },
+        "motor_rate": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "no": 52.0,
+              "two_rate": 60.0
+            },
+            "2": {
+              "no": 14.0,
+              "two_rate": 47.3
+            },
+            "3": {
+              "no": 32.0,
+              "two_rate": 61.9
+            },
+            "4": {
+              "no": 25.0,
+              "two_rate": 26.0
+            },
+            "5": {
+              "no": 56.0,
+              "two_rate": 22.2
+            },
+            "6": {
+              "no": 18.0,
+              "two_rate": 52.1
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive"
+        },
+        "boat_rate": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "no": 74.0,
+              "two_rate": 33.8
+            },
+            "2": {
+              "no": 53.0,
+              "two_rate": 39.1
+            },
+            "3": {
+              "no": 69.0,
+              "two_rate": 31.9
+            },
+            "4": {
+              "no": 41.0,
+              "two_rate": 45.7
+            },
+            "5": {
+              "no": 63.0,
+              "two_rate": 29.5
+            },
+            "6": {
+              "no": 48.0,
+              "two_rate": 40.3
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive"
+        },
+        "comments": {
+          "status": "verified",
+          "value": {
+            "1": "ちょっと伸び寄りだけど、出足も悪くない。微調整でいい。",
+            "2": "全く届かなかったスタートが届くようになった。足は普通。",
+            "3": "乗りやすかった。自分としては出足はもうちょっと欲しい。",
+            "4": "伸びはもう少し欲しいがグリップしてしっかり止まっている。",
+            "5": "整備して伸びだけは持つようになったけど、レース足がない。",
+            "6": "伸びも付いてきた。悪くないので、このペラでいく。"
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "前日コメント"
+        },
+        "leg_evaluation": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "出足": "○",
+              "伸び足": "○",
+              "回り足": "○"
+            },
+            "2": {
+              "出足": "○",
+              "伸び足": "○",
+              "回り足": "○"
+            },
+            "3": {
+              "出足": "○",
+              "伸び足": "○",
+              "回り足": "○"
+            },
+            "4": {
+              "出足": "○",
+              "伸び足": "○",
+              "回り足": "◎"
+            },
+            "5": {
+              "出足": "△",
+              "伸び足": "○",
+              "回り足": "△"
+            },
+            "6": {
+              "出足": "○",
+              "伸び足": "○",
+              "回り足": "○"
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "公式のモーター評価(出足・伸び足・回り足)"
+        },
+        "meeting_results": {
+          "status": "verified",
+          "value": {
+            "1": [
+              {
+                "day": "20261227",
+                "race": 1,
+                "finish": "2",
+                "course": 3,
+                "st": 0.2,
+                "start_order": 2.0
+              },
+              {
+                "day": "20261227",
+                "race": 10,
+                "finish": "6",
+                "course": 6,
+                "st": 0.17,
+                "start_order": 2.0
+              },
+              {
+                "day": "20261228",
+                "race": 6,
+                "finish": "6",
+                "course": 4,
+                "st": 0.15,
+                "start_order": 3.0
+              },
+              {
+                "day": "20261229",
+                "race": 6,
+                "finish": "3",
+                "course": 5,
+                "st": 0.06,
+                "start_order": 2.0
+              }
+            ],
+            "2": [
+              {
+                "day": "20261227",
+                "race": 6,
+                "finish": "4",
+                "course": 4,
+                "st": 0.17,
+                "start_order": 6.0
+              },
+              {
+                "day": "20261228",
+                "race": 3,
+                "finish": "5",
+                "course": 1,
+                "st": 0.25,
+                "start_order": 5.0
+              },
+              {
+                "day": "20261228",
+                "race": 10,
+                "finish": "6",
+                "course": 6,
+                "st": 0.11,
+                "start_order": 1.0
+              },
+              {
+                "day": "20261229",
+                "race": 5,
+                "finish": "2",
+                "course": 3,
+                "st": 0.09,
+                "start_order": 1.0
+              }
+            ],
+            "3": [
+              {
+                "day": "20261227",
+                "race": 5,
+                "finish": "5",
+                "course": 5,
+                "st": 0.21,
+                "start_order": 6.0
+              },
+              {
+                "day": "20261227",
+                "race": 9,
+                "finish": "5",
+                "course": 4,
+                "st": 0.16,
+                "start_order": 3.0
+              },
+              {
+                "day": "20261228",
+                "race": 9,
+                "finish": "5",
+                "course": 6,
+                "st": 0.04,
+                "start_order": 1.0
+              },
+              {
+                "day": "20261229",
+                "race": 1,
+                "finish": "3",
+                "course": 2,
+                "st": 0.39,
+                "start_order": 6.0
+              }
+            ],
+            "4": [
+              {
+                "day": "20261227",
+                "race": 2,
+                "finish": "3",
+                "course": 1,
+                "st": 0.14,
+                "start_order": 4.0
+              },
+              {
+                "day": "20261227",
+                "race": 11,
+                "finish": "6",
+                "course": 3,
+                "st": 0.2,
+                "start_order": 3.0
+              },
+              {
+                "day": "20261228",
+                "race": 1,
+                "finish": "5",
+                "course": 5,
+                "st": 0.13,
+                "start_order": 3.0
+              },
+              {
+                "day": "20261229",
+                "race": 4,
+                "finish": "3",
+                "course": 2,
+                "st": 0.2,
+                "start_order": 5.0
+              },
+              {
+                "day": "20261229",
+                "race": 8,
+                "finish": "3",
+                "course": 6,
+                "st": 0.13,
+                "start_order": 4.0
+              }
+            ],
+            "5": [
+              {
+                "day": "20261227",
+                "race": 1,
+                "finish": "5",
+                "course": 2,
+                "st": 0.31,
+                "start_order": 5.0
+              },
+              {
+                "day": "20261227",
+                "race": 11,
+                "finish": "5",
+                "course": 6,
+                "st": 0.41,
+                "start_order": 6.0
+              },
+              {
+                "day": "20261228",
+                "race": 3,
+                "finish": "4",
+                "course": 6,
+                "st": 0.16,
+                "start_order": 3.0
+              },
+              {
+                "day": "20261228",
+                "race": 9,
+                "finish": "2",
+                "course": 3,
+                "st": 0.1,
+                "start_order": 3.0
+              },
+              {
+                "day": "20261229",
+                "race": 4,
+                "finish": "5",
+                "course": 1,
+                "st": 0.19,
+                "start_order": 4.0
+              }
+            ],
+            "6": [
+              {
+                "day": "20261227",
+                "race": 4,
+                "finish": "4",
+                "course": 6,
+                "st": 0.17,
+                "start_order": 2.0
+              },
+              {
+                "day": "20261228",
+                "race": 1,
+                "finish": "6",
+                "course": 6,
+                "st": 0.15,
+                "start_order": 5.0
+              },
+              {
+                "day": "20261228",
+                "race": 6,
+                "finish": "5",
+                "course": 6,
+                "st": 0.21,
+                "start_order": 6.0
+              },
+              {
+                "day": "20261229",
+                "race": 9,
+                "finish": "5",
+                "course": 6,
+                "st": 0.09,
+                "start_order": 2.0
+              }
+            ]
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "対象レースより前の結果だけを保存"
+        },
+        "reporter_prediction": {
+          "status": "verified",
+          "value": {
+            "reporter": {
+              "entry": "123/456",
+              "focus": [
+                "1=2<43",
+                "1=4<23",
+                "1-3<24"
+              ],
+              "confidence": null,
+              "comment": "機力差はそれほどなさそう。鐘ケ江がコース有利に運べる。上向きの小川は差し"
+            },
+            "jlc_data": {
+              "entry": "123456",
+              "focus": [
+                "5-4-2",
+                "5-4-1",
+                "4-5-2",
+                "4-5-1",
+                "5-2-4"
+              ],
+              "confidence": 75.0,
+              "comment": ""
+            },
+            "marks": {
+              "1": "icon_1.png",
+              "2": "icon_2.png",
+              "3": "icon_4.png",
+              "4": "icon_3.png",
+              "5": "",
+              "6": ""
+            },
+            "jlc_marks": {
+              "1": "icon_4.png",
+              "2": "icon_3.png",
+              "3": "",
+              "4": "icon_2.png",
+              "5": "icon_1.png",
+              "6": ""
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "前日の記者予想とJLCデータ予想"
+        },
+        "course_stats": {
+          "status": "verified",
+          "value": {
+            "1": [
+              {
+                "course": "1",
+                "starts": 12,
+                "average_st": 0.13,
+                "finish_counts": [
+                  5,
+                  3,
+                  0
+                ],
+                "finish_rates": [
+                  41.7,
+                  25.0,
+                  0.0
+                ]
+              },
+              {
+                "course": "2",
+                "starts": 22,
+                "average_st": 0.16,
+                "finish_counts": [
+                  2,
+                  5,
+                  2
+                ],
+                "finish_rates": [
+                  9.1,
+                  22.7,
+                  9.1
+                ]
+              },
+              {
+                "course": "3",
+                "starts": 16,
+                "average_st": 0.17,
+                "finish_counts": [
+                  1,
+                  2,
+                  3
+                ],
+                "finish_rates": [
+                  6.2,
+                  12.5,
+                  18.8
+                ]
+              },
+              {
+                "course": "4",
+                "starts": 36,
+                "average_st": 0.17,
+                "finish_counts": [
+                  1,
+                  3,
+                  5
+                ],
+                "finish_rates": [
+                  2.8,
+                  8.3,
+                  13.9
+                ]
+              },
+              {
+                "course": "5",
+                "starts": 45,
+                "average_st": 0.17,
+                "finish_counts": [
+                  0,
+                  6,
+                  7
+                ],
+                "finish_rates": [
+                  0.0,
+                  13.3,
+                  15.6
+                ]
+              },
+              {
+                "course": "6",
+                "starts": 51,
+                "average_st": 0.22,
+                "finish_counts": [
+                  1,
+                  1,
+                  5
+                ],
+                "finish_rates": [
+                  2.0,
+                  2.0,
+                  9.8
+                ]
+              }
+            ],
+            "2": [
+              {
+                "course": "1",
+                "starts": 26,
+                "average_st": 0.17,
+                "finish_counts": [
+                  9,
+                  4,
+                  2
+                ],
+                "finish_rates": [
+                  34.6,
+                  15.4,
+                  7.7
+                ]
+              },
+              {
+                "course": "2",
+                "starts": 24,
+                "average_st": 0.19,
+                "finish_counts": [
+                  1,
+                  5,
+                  2
+                ],
+                "finish_rates": [
+                  4.2,
+                  20.8,
+                  8.3
+                ]
+              },
+              {
+                "course": "3",
+                "starts": 35,
+                "average_st": 0.17,
+                "finish_counts": [
+                  2,
+                  5,
+                  4
+                ],
+                "finish_rates": [
+                  5.7,
+                  14.3,
+                  11.4
+                ]
+              },
+              {
+                "course": "4",
+                "starts": 31,
+                "average_st": 0.17,
+                "finish_counts": [
+                  0,
+                  4,
+                  8
+                ],
+                "finish_rates": [
+                  0.0,
+                  12.9,
+                  25.8
+                ]
+              },
+              {
+                "course": "5",
+                "starts": 34,
+                "average_st": 0.17,
+                "finish_counts": [
+                  2,
+                  1,
+                  7
+                ],
+                "finish_rates": [
+                  5.9,
+                  2.9,
+                  20.6
+                ]
+              },
+              {
+                "course": "6",
+                "starts": 23,
+                "average_st": 0.19,
+                "finish_counts": [
+                  0,
+                  1,
+                  3
+                ],
+                "finish_rates": [
+                  0.0,
+                  4.3,
+                  13.0
+                ]
+              }
+            ],
+            "3": [
+              {
+                "course": "1",
+                "starts": 12,
+                "average_st": 0.2,
+                "finish_counts": [
+                  1,
+                  1,
+                  2
+                ],
+                "finish_rates": [
+                  8.3,
+                  8.3,
+                  16.7
+                ]
+              },
+              {
+                "course": "2",
+                "starts": 19,
+                "average_st": 0.23,
+                "finish_counts": [
+                  0,
+                  4,
+                  2
+                ],
+                "finish_rates": [
+                  0.0,
+                  21.1,
+                  10.5
+                ]
+              },
+              {
+                "course": "3",
+                "starts": 26,
+                "average_st": 0.2,
+                "finish_counts": [
+                  0,
+                  3,
+                  2
+                ],
+                "finish_rates": [
+                  0.0,
+                  11.5,
+                  7.7
+                ]
+              },
+              {
+                "course": "4",
+                "starts": 27,
+                "average_st": 0.2,
+                "finish_counts": [
+                  0,
+                  2,
+                  6
+                ],
+                "finish_rates": [
+                  0.0,
+                  7.4,
+                  22.2
+                ]
+              },
+              {
+                "course": "5",
+                "starts": 26,
+                "average_st": 0.2,
+                "finish_counts": [
+                  0,
+                  1,
+                  3
+                ],
+                "finish_rates": [
+                  0.0,
+                  3.8,
+                  11.5
+                ]
+              },
+              {
+                "course": "6",
+                "starts": 37,
+                "average_st": 0.23,
+                "finish_counts": [
+                  0,
+                  0,
+                  3
+                ],
+                "finish_rates": [
+                  0.0,
+                  0.0,
+                  8.1
+                ]
+              }
+            ],
+            "4": [
+              {
+                "course": "1",
+                "starts": 28,
+                "average_st": 0.13,
+                "finish_counts": [
+                  8,
+                  8,
+                  3
+                ],
+                "finish_rates": [
+                  28.6,
+                  28.6,
+                  10.7
+                ]
+              },
+              {
+                "course": "2",
+                "starts": 37,
+                "average_st": 0.16,
+                "finish_counts": [
+                  0,
+                  8,
+                  10
+                ],
+                "finish_rates": [
+                  0.0,
+                  21.6,
+                  27.0
+                ]
+              },
+              {
+                "course": "3",
+                "starts": 39,
+                "average_st": 0.15,
+                "finish_counts": [
+                  3,
+                  8,
+                  10
+                ],
+                "finish_rates": [
+                  7.7,
+                  20.5,
+                  25.6
+                ]
+              },
+              {
+                "course": "4",
+                "starts": 38,
+                "average_st": 0.18,
+                "finish_counts": [
+                  1,
+                  6,
+                  4
+                ],
+                "finish_rates": [
+                  2.6,
+                  15.8,
+                  10.5
+                ]
+              },
+              {
+                "course": "5",
+                "starts": 39,
+                "average_st": 0.18,
+                "finish_counts": [
+                  0,
+                  4,
+                  4
+                ],
+                "finish_rates": [
+                  0.0,
+                  10.3,
+                  10.3
+                ]
+              },
+              {
+                "course": "6",
+                "starts": 28,
+                "average_st": 0.23,
+                "finish_counts": [
+                  0,
+                  1,
+                  4
+                ],
+                "finish_rates": [
+                  0.0,
+                  3.6,
+                  14.3
+                ]
+              }
+            ],
+            "5": [
+              {
+                "course": "1",
+                "starts": 24,
+                "average_st": 0.17,
+                "finish_counts": [
+                  11,
+                  6,
+                  2
+                ],
+                "finish_rates": [
+                  45.8,
+                  25.0,
+                  8.3
+                ]
+              },
+              {
+                "course": "2",
+                "starts": 36,
+                "average_st": 0.2,
+                "finish_counts": [
+                  6,
+                  9,
+                  6
+                ],
+                "finish_rates": [
+                  16.7,
+                  25.0,
+                  16.7
+                ]
+              },
+              {
+                "course": "3",
+                "starts": 32,
+                "average_st": 0.18,
+                "finish_counts": [
+                  5,
+                  9,
+                  5
+                ],
+                "finish_rates": [
+                  15.6,
+                  28.1,
+                  15.6
+                ]
+              },
+              {
+                "course": "4",
+                "starts": 36,
+                "average_st": 0.19,
+                "finish_counts": [
+                  7,
+                  2,
+                  5
+                ],
+                "finish_rates": [
+                  19.4,
+                  5.6,
+                  13.9
+                ]
+              },
+              {
+                "course": "5",
+                "starts": 36,
+                "average_st": 0.19,
+                "finish_counts": [
+                  2,
+                  4,
+                  6
+                ],
+                "finish_rates": [
+                  5.6,
+                  11.1,
+                  16.7
+                ]
+              },
+              {
+                "course": "6",
+                "starts": 24,
+                "average_st": 0.19,
+                "finish_counts": [
+                  1,
+                  2,
+                  4
+                ],
+                "finish_rates": [
+                  4.2,
+                  8.3,
+                  16.7
+                ]
+              }
+            ],
+            "6": [
+              {
+                "course": "1",
+                "starts": 0,
+                "average_st": null,
+                "finish_counts": [
+                  0,
+                  0,
+                  0
+                ],
+                "finish_rates": null
+              },
+              {
+                "course": "2",
+                "starts": 0,
+                "average_st": null,
+                "finish_counts": [
+                  0,
+                  0,
+                  0
+                ],
+                "finish_rates": null
+              },
+              {
+                "course": "3",
+                "starts": 0,
+                "average_st": null,
+                "finish_counts": [
+                  0,
+                  0,
+                  0
+                ],
+                "finish_rates": null
+              },
+              {
+                "course": "4",
+                "starts": 0,
+                "average_st": null,
+                "finish_counts": [
+                  0,
+                  0,
+                  0
+                ],
+                "finish_rates": null
+              },
+              {
+                "course": "5",
+                "starts": 0,
+                "average_st": null,
+                "finish_counts": [
+                  0,
+                  0,
+                  0
+                ],
+                "finish_rates": null
+              },
+              {
+                "course": "6",
+                "starts": 16,
+                "average_st": 0.24,
+                "finish_counts": [
+                  0,
+                  0,
+                  0
+                ],
+                "finish_rates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "進入コース別の全国成績。率は着回数から計算"
+        },
+        "recent_national": {
+          "status": "verified",
+          "value": {
+            "1": [
+              {
+                "grade": "一般",
+                "venue": "江戸川",
+                "period": "26/09/18~26/09/23",
+                "results": "454354464"
+              },
+              {
+                "grade": "一般",
+                "venue": "戸田",
+                "period": "26/09/03~26/09/06",
+                "results": "52F266"
+              },
+              {
+                "grade": "一般",
+                "venue": "大村",
+                "period": "26/08/20~26/08/23",
+                "results": "453544"
+              }
+            ],
+            "2": [
+              {
+                "grade": "一般",
+                "venue": "宮島",
+                "period": "26/12/10~26/12/13",
+                "results": "555225"
+              },
+              {
+                "grade": "一般",
+                "venue": "住之江",
+                "period": "26/11/21~26/11/26",
+                "results": "664転5623"
+              },
+              {
+                "grade": "一般",
+                "venue": "江戸川",
+                "period": "26/11/05~26/11/08",
+                "results": "2545431"
+              }
+            ],
+            "3": [
+              {
+                "grade": "一般",
+                "venue": "丸亀",
+                "period": "26/12/13~26/12/18",
+                "results": "323444564"
+              },
+              {
+                "grade": "一般",
+                "venue": "芦屋",
+                "period": "26/12/01~26/12/05",
+                "results": "6665434"
+              },
+              {
+                "grade": "一般",
+                "venue": "鳴門",
+                "period": "26/11/18~26/11/23",
+                "results": "236236失44"
+              }
+            ],
+            "4": [
+              {
+                "grade": "一般",
+                "venue": "からつ",
+                "period": "26/12/10~26/12/15",
+                "results": "251553353"
+              },
+              {
+                "grade": "一般",
+                "venue": "びわこ",
+                "period": "26/11/23~26/11/27",
+                "results": "6445542"
+              },
+              {
+                "grade": "一般",
+                "venue": "福岡",
+                "period": "26/11/01~26/11/06",
+                "results": "2345655232"
+              }
+            ],
+            "5": [
+              {
+                "grade": "一般",
+                "venue": "三国",
+                "period": "26/12/16~26/12/19",
+                "results": "344534"
+              },
+              {
+                "grade": "一般",
+                "venue": "浜名湖",
+                "period": "26/11/28~26/12/03",
+                "results": "21143451415"
+              },
+              {
+                "grade": "一般",
+                "venue": "からつ",
+                "period": "26/11/12~26/11/17",
+                "results": "122114324"
+              }
+            ],
+            "6": [
+              {
+                "grade": "一般",
+                "venue": "からつ",
+                "period": "26/12/10~26/12/15",
+                "results": "562656656"
+              },
+              {
+                "grade": "一般",
+                "venue": "徳山",
+                "period": "26/11/24~26/11/29",
+                "results": "F656655"
+              },
+              {
+                "grade": "一般",
+                "venue": "福岡",
+                "period": "26/11/01~26/11/06",
+                "results": "65妨656665"
+              }
+            ]
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "全国の過去3節"
+        },
+        "recent_local": {
+          "status": "verified",
+          "value": {
+            "1": [
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/08/07~26/08/12",
+                "results": "F5355454"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/07/25~26/07/29",
+                "results": "46642661"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/06/28~26/07/03",
+                "results": "254514522"
+              }
+            ],
+            "2": [
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "25/04/24~25/04/29",
+                "results": "646646334"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "25/01/26~25/01/30",
+                "results": "264"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "24/11/05~24/11/10",
+                "results": "456424515"
+              }
+            ],
+            "3": [
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/07/25~26/07/29",
+                "results": "56664442"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/05/15~26/05/20",
+                "results": "65565464"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "24/12/31~25/01/06",
+                "results": "55565564344"
+              }
+            ],
+            "4": [
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/08/07~26/08/12",
+                "results": "2244265353"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/05/01~26/05/06",
+                "results": "655536415"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/01/01~26/01/06",
+                "results": "5225442235"
+              }
+            ],
+            "5": [
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/10/13~26/10/18",
+                "results": "3431114125"
+              },
+              {
+                "grade": "一般",
+                "venue": "若松",
+                "period": "26/08/07~26/08/12",
+                "results": "14112516616"
+              },
+              {
+                "grade": "GIII",
+                "venue": "若松",
+                "period": "26/04/22~26/04/27",
+                "results": "65"
+              }
+            ],
+            "6": []
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "若松の過去3節。出走がない選手は空"
+        },
+        "course_last10": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 1,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 1,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 1,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 1,
+                  "finish": "1"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 1,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 1,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 1,
+                  "finish": "1"
+                }
+              ],
+              "count": 10,
+              "win_rate": 7.3,
+              "average_st": 0.14,
+              "start_order": 2.6
+            },
+            "2": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 2,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 2,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 3,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 3,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 2,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 2,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 3,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 2,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 2,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 2,
+                  "finish": "5"
+                }
+              ],
+              "count": 10,
+              "win_rate": 3.3,
+              "average_st": 0.18,
+              "start_order": 3.4
+            },
+            "3": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 3,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 3,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 3,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 3,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 3,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 3,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 3,
+                  "finish": "失"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 3,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 3,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 3,
+                  "finish": "2"
+                }
+              ],
+              "count": 10,
+              "win_rate": 3.56,
+              "average_st": 0.17,
+              "start_order": 3.5
+            },
+            "4": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 4,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 4,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 4,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 4,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 4,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 4,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 4,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 4,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 4,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 4,
+                  "finish": "5"
+                }
+              ],
+              "count": 10,
+              "win_rate": 4.5,
+              "average_st": 0.17,
+              "start_order": 3.3
+            },
+            "5": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 5,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 5,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 5,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 5,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 5,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 5,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 5,
+                  "finish": "3"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 5,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 5,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 5,
+                  "finish": "4"
+                }
+              ],
+              "count": 10,
+              "win_rate": 4.8,
+              "average_st": 0.2,
+              "start_order": 3.8
+            },
+            "6": {
+              "runs": [
+                {
+                  "runs_ago": 10,
+                  "course": 6,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 9,
+                  "course": 6,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 8,
+                  "course": 6,
+                  "finish": "2"
+                },
+                {
+                  "runs_ago": 7,
+                  "course": 6,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 6,
+                  "course": 6,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 5,
+                  "course": 6,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 4,
+                  "course": 6,
+                  "finish": "5"
+                },
+                {
+                  "runs_ago": 3,
+                  "course": 6,
+                  "finish": "4"
+                },
+                {
+                  "runs_ago": 2,
+                  "course": 6,
+                  "finish": "6"
+                },
+                {
+                  "runs_ago": 1,
+                  "course": 6,
+                  "finish": "5"
+                }
+              ],
+              "count": 10,
+              "win_rate": 2.3,
+              "average_st": 0.2,
+              "start_order": 3.8
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "枠番別。進入の空欄は枠なり"
+        },
+        "score_rate": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "rate": 4.25,
+              "rank": 30.0,
+              "early_race": "9R"
+            },
+            "2": {
+              "rate": 4.0,
+              "rank": 31.0,
+              "early_race": "10R"
+            },
+            "3": {
+              "rate": 3.0,
+              "rank": 36.0,
+              "early_race": "8R"
+            },
+            "4": {
+              "rate": 4.4,
+              "rank": 28.0,
+              "early_race": ""
+            },
+            "5": {
+              "rate": 3.8,
+              "rank": 32.0,
+              "early_race": "12R"
+            },
+            "6": {
+              "rate": 2.25,
+              "rank": 40.0,
+              "early_race": "7R"
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "公式の得点率早見。対象レースの直前までの得点で計算されている"
+        },
+        "qualification_scenarios": {
+          "status": "verified",
+          "value": {
+            "1": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.4
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.6
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.2
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.8
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.6
+              }
+            ],
+            "2": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.2
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.8
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.4
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.0
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.6
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.4
+              }
+            ],
+            "3": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 4.4
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.6
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.2
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.8
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.6
+              }
+            ],
+            "4": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 5.33
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 5.0
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.67
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 4.33
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 4.0
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.83
+              }
+            ],
+            "5": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 4.83
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 4.5
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 4.17
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 3.83
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 3.5
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 3.33
+              }
+            ],
+            "6": [
+              {
+                "finish": 1,
+                "points": 10,
+                "rate": 3.8
+              },
+              {
+                "finish": 2,
+                "points": 8,
+                "rate": 3.4
+              },
+              {
+                "finish": 3,
+                "points": 6,
+                "rate": 3.0
+              },
+              {
+                "finish": 4,
+                "points": 4,
+                "rate": 2.6
+              },
+              {
+                "finish": 5,
+                "points": 2,
+                "rate": 2.2
+              },
+              {
+                "finish": 6,
+                "points": 1,
+                "rate": 2.0
+              }
+            ]
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:28+09:00",
+          "phase": "archive",
+          "detail": "公式の得点率早見。対象レースの直前までの得点で計算されている"
+        },
+        "motor_history": {
+          "status": "verified",
+          "value": {
+            "1": [
+              {
+                "motor_no": 52,
+                "meeting": "前節",
+                "racer": "山川雄大",
+                "results": "225166252"
+              },
+              {
+                "motor_no": 52,
+                "meeting": "2節前",
+                "racer": "湯川浩司",
+                "results": "11転1313"
+              }
+            ],
+            "2": [
+              {
+                "motor_no": 14,
+                "meeting": "前節",
+                "racer": "桂林寛",
+                "results": "356156"
+              },
+              {
+                "motor_no": 14,
+                "meeting": "2節前",
+                "racer": "知念伶奈",
+                "results": "63665"
+              },
+              {
+                "motor_no": 14,
+                "meeting": "3節前",
+                "racer": "中辻崇人",
+                "results": "11221111"
+              }
+            ],
+            "3": [
+              {
+                "motor_no": 32,
+                "meeting": "前節",
+                "racer": "堤昇",
+                "results": "1312転4"
+              },
+              {
+                "motor_no": 32,
+                "meeting": "2節前",
+                "racer": "後藤翔之",
+                "results": "21231226"
+              },
+              {
+                "motor_no": 32,
+                "meeting": "3節前",
+                "racer": "長田頼宗",
+                "results": "1452124"
+              }
+            ],
+            "4": [
+              {
+                "motor_no": 25,
+                "meeting": "前節",
+                "racer": "山田和佐",
+                "results": "253341"
+              },
+              {
+                "motor_no": 25,
+                "meeting": "2節前",
+                "racer": "小坂宗司",
+                "results": "163333353"
+              },
+              {
+                "motor_no": 25,
+                "meeting": "3節前",
+                "racer": "山田祐也",
+                "results": "41452613"
+              }
+            ],
+            "5": [
+              {
+                "motor_no": 56,
+                "meeting": "前節",
+                "racer": "佐藤駿介",
+                "results": "553656"
+              },
+              {
+                "motor_no": 56,
+                "meeting": "2節前",
+                "racer": "小野信樹",
+                "results": "6616524"
+              },
+              {
+                "motor_no": 56,
+                "meeting": "3節前",
+                "racer": "貫地谷直人",
+                "results": "35213"
+              }
+            ],
+            "6": [
+              {
+                "motor_no": 18,
+                "meeting": "前節",
+                "racer": "森永淳",
+                "results": "332112転"
+              },
+              {
+                "motor_no": 18,
+                "meeting": "2節前",
+                "racer": "柳内敬太",
+                "results": "235312524"
+              },
+              {
+                "motor_no": 18,
+                "meeting": "3節前",
+                "racer": "杉山貴博",
+                "results": "2642421"
+              }
+            ]
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:29+09:00",
+          "phase": "archive",
+          "detail": "このモーターの前節から3節前まで。使われていない節は省く"
+        },
+        "ability": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "index": 42.0,
+              "lane_compatibility": {
+                "filled": 4,
+                "max": 5
+              },
+              "start_power": {
+                "filled": 5,
+                "max": 8
+              }
+            },
+            "2": {
+              "index": 45.0,
+              "lane_compatibility": {
+                "filled": 1,
+                "max": 5
+              },
+              "start_power": {
+                "filled": 3,
+                "max": 8
+              }
+            },
+            "3": {
+              "index": 39.0,
+              "lane_compatibility": {
+                "filled": 1,
+                "max": 5
+              },
+              "start_power": {
+                "filled": 4,
+                "max": 8
+              }
+            },
+            "4": {
+              "index": 46.0,
+              "lane_compatibility": {
+                "filled": 2,
+                "max": 5
+              },
+              "start_power": {
+                "filled": 4,
+                "max": 8
+              }
+            },
+            "5": {
+              "index": 48.0,
+              "lane_compatibility": {
+                "filled": 2,
+                "max": 5
+              },
+              "start_power": {
+                "filled": 2,
+                "max": 8
+              }
+            },
+            "6": {
+              "index": null,
+              "lane_compatibility": {
+                "filled": 1,
+                "max": 5
+              },
+              "start_power": {
+                "filled": 2,
+                "max": 8
+              }
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:29+09:00",
+          "phase": "archive",
+          "detail": "若松公式の能力値・枠番相性・スタート力。値の空欄は公式で「－」の選手"
+        },
+        "expert_prediction": {
+          "status": "verified",
+          "value": {
+            "headline": "鐘ケ江がインで踏ん張る",
+            "focus": [
+              "1=2-345",
+              "1-4=235"
+            ],
+            "comment": "鐘ケ江がコースの利を生かして先に回る。相手は差しに回る小川とみるが、カドから仕掛ける國弘にもチャンスある。奥村は連動して。",
+            "pit_hunter": null
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:29+09:00",
+          "phase": "archive",
+          "detail": "日刊スポーツ記者の直前予想。pit_hunter はピットハンター(ないレースは空)"
+        },
+        "exhibition_time": {
+          "status": "verified",
+          "value": {
+            "1": 6.83,
+            "2": 6.88,
+            "3": 6.87,
+            "4": 6.86,
+            "5": 6.89,
+            "6": 6.88
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "lap_time": {
+          "status": "verified",
+          "value": {
+            "1": 36.83,
+            "2": 37.02,
+            "3": 37.52,
+            "4": 37.1,
+            "5": 37.14,
+            "6": 36.75
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "turn_time": {
+          "status": "verified",
+          "value": {
+            "1": 5.77,
+            "2": 5.78,
+            "3": 5.9,
+            "4": 5.97,
+            "5": 5.63,
+            "6": 5.77
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "straight_time": {
+          "status": "verified",
+          "value": {
+            "1": 6.03,
+            "2": 6.17,
+            "3": 6.08,
+            "4": 6.07,
+            "5": 6.05,
+            "6": 6.04
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "tilt": {
+          "status": "verified",
+          "value": {
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": -0.5,
+            "5": -0.5,
+            "6": -0.5
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "weight": {
+          "status": "verified",
+          "value": {
+            "3": {
+              "weight": 48.9,
+              "weight_adjustment": 0.0
+            },
+            "6": {
+              "weight": 52.2,
+              "weight_adjustment": 0.0
+            },
+            "5": {
+              "weight": 46.0,
+              "weight_adjustment": 1.0
+            },
+            "2": {
+              "weight": 51.5,
+              "weight_adjustment": 0.5
+            },
+            "4": {
+              "weight": 50.5,
+              "weight_adjustment": 1.5
+            },
+            "1": {
+              "weight": 52.4,
+              "weight_adjustment": 0.0
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive",
+          "detail": "体重と調整重量(kg)"
+        },
+        "parts": {
+          "status": "verified",
+          "value": {
+            "1": "公式欄空白",
+            "2": "公式欄空白",
+            "3": "公式欄空白",
+            "4": "公式欄空白",
+            "5": "公式欄空白",
+            "6": "公式欄空白"
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "meeting_st": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "average_st": 0.15,
+              "start_order": 2.3
+            },
+            "2": {
+              "average_st": 0.16,
+              "start_order": 3.3
+            },
+            "3": {
+              "average_st": 0.2,
+              "start_order": 4.3
+            },
+            "4": {
+              "average_st": 0.16,
+              "start_order": 3.8
+            },
+            "5": {
+              "average_st": 0.23,
+              "start_order": 4.2
+            },
+            "6": {
+              "average_st": 0.16,
+              "start_order": 3.8
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive",
+          "detail": "今節の平均STと平均スタート順"
+        },
+        "entry_order": {
+          "status": "verified",
+          "value": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "exhibition_st": {
+          "status": "verified",
+          "value": {
+            "1": 0.19,
+            "2": 0.08,
+            "3": 0.11,
+            "4": 0.05,
+            "5": 0.01,
+            "6": 0.25
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "start_exhibition_evaluation": {
+          "status": "derived",
+          "value": {
+            "order": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "st": {
+              "1": 0.19,
+              "2": 0.08,
+              "3": 0.11,
+              "4": 0.05,
+              "5": 0.01,
+              "6": 0.25
+            },
+            "start_type": {
+              "1": "S",
+              "2": "S",
+              "3": "S",
+              "4": "D",
+              "5": "D",
+              "6": "D"
+            },
+            "method": "official measured data only; no invented grade"
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive"
+        },
+        "exhibition_weather": {
+          "status": "verified",
+          "value": {
+            "weather": "くもり",
+            "direction": "北東(追い風)",
+            "wind": "5m",
+            "wave": "5cm",
+            "air_temp": "9.0°C",
+            "water_temp": "12.0°C"
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:30+09:00",
+          "phase": "archive",
+          "detail": "公式の直前情報の気象。1R終了時点"
+        },
+        "result": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "finish": "2",
+              "name_time": "鐘ヶ江真司1'52\"0"
+            },
+            "2": {
+              "finish": "1",
+              "name_time": "小川日紀太1'50\"7"
+            },
+            "3": {
+              "finish": "3",
+              "name_time": "増本杏珠1'53\"5"
+            },
+            "4": {
+              "finish": "5",
+              "name_time": "國弘翔平"
+            },
+            "5": {
+              "finish": "4",
+              "name_time": "奥村明日香1'54\"5"
+            },
+            "6": {
+              "finish": "6",
+              "name_time": "松永隼ノ助"
+            }
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:31+09:00",
+          "phase": "archive",
+          "detail": "全6艇の艇番・登録番号・氏名・着順・タイムを全国公式と照合",
+          "technique": "差し",
+          "st_by_course": [
+            ".16",
+            ".18",
+            ".19",
+            ".24",
+            ".26",
+            ".37"
+          ],
+          "crosscheck": "https://www.boatrace.jp/owpc/pc/race/raceresult?hd=20261230&jcd=20&rno=1",
+          "crosschecked_at": "2027-01-01T16:52:29+09:00"
+        },
+        "payout": {
+          "status": "verified",
+          "value": [
+            {
+              "combination": "2-1-3",
+              "yen": 5450
+            }
+          ],
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:31+09:00",
+          "phase": "archive",
+          "crosscheck": "https://www.boatrace.jp/owpc/pc/race/raceresult?hd=20261230&jcd=20&rno=1",
+          "crosschecked_at": "2027-01-01T16:52:29+09:00",
+          "detail": "全国公式の三連単組番・払戻金と一致"
+        },
+        "race_weather": {
+          "status": "verified",
+          "value": {
+            "weather": "くもり",
+            "direction": "北東(追い風)",
+            "wind": "5m",
+            "wave": "5cm",
+            "air_temp": "9.0°C",
+            "water_temp": "12.0°C"
+          },
+          "source": "https://www.wmb.jp/sp/",
+          "collected_at": "2027-01-01T16:51:31+09:00",
+          "phase": "archive"
+        },
+        "odds": {
+          "status": "verified",
+          "value": {
+            "type": "closing",
+            "combinations": {
+              "1-2-3": 14.0,
+              "2-1-3": 54.5,
+              "3-1-2": 166.6,
+              "4-1-2": 36.6,
+              "5-1-2": 104.6,
+              "6-1-2": 768.6,
+              "1-2-4": 8.3,
+              "2-1-4": 26.1,
+              "3-1-4": 144.9,
+              "4-1-3": 103.0,
+              "5-1-3": 182.7,
+              "6-1-3": 1275.0,
+              "1-2-5": 17.5,
+              "2-1-5": 42.2,
+              "3-1-5": 163.7,
+              "4-1-5": 37.3,
+              "5-1-4": 96.1,
+              "6-1-4": 768.6,
+              "1-2-6": 88.5,
+              "2-1-6": 221.5,
+              "3-1-6": 551.9,
+              "4-1-6": 146.8,
+              "5-1-6": 310.5,
+              "6-1-5": 1032.0,
+              "1-3-2": 19.8,
+              "2-3-1": 119.6,
+              "3-2-1": 176.2,
+              "4-2-1": 53.2,
+              "5-2-1": 160.7,
+              "6-2-1": 996.1,
+              "1-3-4": 20.0,
+              "2-3-4": 94.8,
+              "3-2-4": 172.4,
+              "4-2-3": 115.9,
+              "5-2-3": 243.9,
+              "6-2-3": 1772.0,
+              "1-3-5": 27.4,
+              "2-3-5": 135.2,
+              "3-2-5": 205.0,
+              "4-2-5": 49.1,
+              "5-2-4": 111.0,
+              "6-2-4": 1414.0,
+              "1-3-6": 127.2,
+              "2-3-6": 475.5,
+              "3-2-6": 551.9,
+              "4-2-6": 242.9,
+              "5-2-6": 511.6,
+              "6-2-5": 1368.0,
+              "1-4-2": 11.9,
+              "2-4-1": 40.9,
+              "3-4-1": 206.5,
+              "4-3-1": 229.6,
+              "5-3-1": 369.9,
+              "6-3-1": 1717.0,
+              "1-4-3": 23.6,
+              "2-4-3": 74.6,
+              "3-4-2": 195.2,
+              "4-3-2": 211.4,
+              "5-3-2": 406.6,
+              "6-3-2": 2274.0,
+              "1-4-5": 16.1,
+              "2-4-5": 40.7,
+              "3-4-5": 184.1,
+              "4-3-5": 206.3,
+              "5-3-4": 344.9,
+              "6-3-4": 2371.0,
+              "1-4-6": 82.4,
+              "2-4-6": 225.0,
+              "3-4-6": 665.3,
+              "4-3-6": 603.3,
+              "5-3-6": 1002.0,
+              "6-3-5": 2439.0,
+              "1-5-2": 31.4,
+              "2-5-1": 87.3,
+              "3-5-1": 268.9,
+              "4-5-1": 39.3,
+              "5-4-1": 89.6,
+              "6-4-1": 1058.0,
+              "1-5-3": 45.7,
+              "2-5-3": 150.3,
+              "3-5-2": 313.4,
+              "4-5-2": 41.6,
+              "5-4-2": 81.2,
+              "6-4-2": 1346.0,
+              "1-5-4": 30.0,
+              "2-5-4": 68.4,
+              "3-5-4": 264.2,
+              "4-5-3": 110.3,
+              "5-4-3": 180.8,
+              "6-4-3": 2028.0,
+              "1-5-6": 148.4,
+              "2-5-6": 389.6,
+              "3-5-6": 914.9,
+              "4-5-6": 109.2,
+              "5-4-6": 259.7,
+              "6-4-5": 1256.0,
+              "1-6-2": 197.3,
+              "2-6-1": 601.2,
+              "3-6-1": 1058.0,
+              "4-6-1": 326.8,
+              "5-6-1": 563.0,
+              "6-5-1": 1438.0,
+              "1-6-3": 281.9,
+              "2-6-3": 1153.0,
+              "3-6-2": 1753.0,
+              "4-6-2": 430.5,
+              "5-6-2": 630.5,
+              "6-5-2": 1634.0,
+              "1-6-4": 224.7,
+              "2-6-4": 576.5,
+              "3-6-4": 1379.0,
+              "4-6-3": 618.9,
+              "5-6-3": 951.0,
+              "6-5-3": 1285.0,
+              "1-6-5": 272.4,
+              "2-6-5": 833.3,
+              "3-6-5": 1618.0,
+              "4-6-5": 301.6,
+              "5-6-4": 692.7,
+              "6-5-4": 1516.0
+            }
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/odds3t?hd=20261230&jcd=20&rno=1",
+          "collected_at": "2027-01-01T16:51:51+09:00",
+          "phase": "archive",
+          "detail": "全国公式補助。取得時点を記録"
+        },
+        "stabilizer": {
+          "status": "verified",
+          "value": false,
+          "source": "https://www.boatrace.jp/owpc/pc/race/beforeinfo?hd=20261230&jcd=20&rno=1",
+          "collected_at": "2027-01-01T16:52:11+09:00",
+          "phase": "archive",
+          "detail": "全国公式の直前情報に「安定板使用」の表示があるか"
+        },
+        "new_propeller": {
+          "status": "verified",
+          "value": {
+            "1": false,
+            "2": false,
+            "3": false,
+            "4": false,
+            "5": false,
+            "6": false
+          },
+          "source": "https://www.boatrace.jp/owpc/pc/race/beforeinfo?hd=20261230&jcd=20&rno=1",
+          "collected_at": "2027-01-01T16:52:11+09:00",
+          "phase": "archive"
+        },
+        "venue_wind_stats": {
+          "status": "derived",
+          "value": {
+            "全体": {
+              "races": 2304,
+              "win_rates": {
+                "1": 58.9,
+                "2": 13.5,
+                "3": 11.3,
+                "4": 9.6,
+                "5": 4.9,
+                "6": 1.8
+              },
+              "course1_range": [
+                56.9,
+                60.9
+              ],
+              "techniques": {
+                "逃げ": 56.2,
+                "差し": 13.2,
+                "まくり": 13.5,
+                "まくり差し": 9.5,
+                "抜き": 6.9,
+                "恵まれ": 0.7
+              }
+            },
+            "方角:北": {
+              "races": 518,
+              "win_rates": {
+                "1": 62.7,
+                "2": 9.8,
+                "3": 10.0,
+                "4": 9.7,
+                "5": 6.0,
+                "6": 1.7
+              },
+              "course1_range": [
+                58.5,
+                66.8
+              ],
+              "techniques": {
+                "逃げ": 61.0,
+                "差し": 7.3,
+                "まくり": 13.5,
+                "まくり差し": 10.6,
+                "抜き": 6.8,
+                "恵まれ": 0.8
+              }
+            },
+            "方角:北東": {
+              "races": 408,
+              "win_rates": {
+                "1": 61.0,
+                "2": 15.4,
+                "3": 9.3,
+                "4": 9.6,
+                "5": 3.7,
+                "6": 1.0
+              },
+              "course1_range": [
+                56.2,
+                65.6
+              ],
+              "techniques": {
+                "逃げ": 58.3,
+                "差し": 15.2,
+                "まくり": 12.7,
+                "まくり差し": 7.8,
+                "抜き": 5.4,
+                "恵まれ": 0.5
+              }
+            },
+            "方角:北西": {
+              "races": 319,
+              "win_rates": {
+                "1": 63.0,
+                "2": 8.8,
+                "3": 12.5,
+                "4": 9.7,
+                "5": 5.3,
+                "6": 0.6
+              },
+              "course1_range": [
+                57.6,
+                68.1
+              ],
+              "techniques": {
+                "逃げ": 60.5,
+                "差し": 10.7,
+                "まくり": 10.3,
+                "まくり差し": 12.9,
+                "抜き": 5.3,
+                "恵まれ": 0.3
+              }
+            },
+            "方角:南": {
+              "races": 13,
+              "win_rates": {
+                "1": 30.8,
+                "2": 15.4,
+                "3": 23.1,
+                "4": 15.4,
+                "5": 7.7,
+                "6": 7.7
+              },
+              "course1_range": [
+                12.7,
+                57.6
+              ],
+              "techniques": {
+                "逃げ": 30.8,
+                "差し": 15.4,
+                "まくり": 38.5,
+                "まくり差し": 7.7,
+                "抜き": 7.7
+              }
+            },
+            "方角:南東": {
+              "races": 54,
+              "win_rates": {
+                "1": 57.4,
+                "2": 16.7,
+                "3": 5.6,
+                "4": 9.3,
+                "5": 7.4,
+                "6": 3.7
+              },
+              "course1_range": [
+                44.2,
+                69.7
+              ],
+              "techniques": {
+                "逃げ": 51.9,
+                "差し": 13.0,
+                "まくり": 14.8,
+                "まくり差し": 7.4,
+                "抜き": 11.1,
+                "恵まれ": 1.9
+              }
+            },
+            "方角:南西": {
+              "races": 57,
+              "win_rates": {
+                "1": 66.7,
+                "2": 10.5,
+                "3": 7.0,
+                "4": 10.5,
+                "5": 1.8,
+                "6": 3.5
+              },
+              "course1_range": [
+                53.7,
+                77.5
+              ],
+              "techniques": {
+                "逃げ": 63.2,
+                "差し": 14.0,
+                "まくり": 7.0,
+                "まくり差し": 8.8,
+                "抜き": 7.0
+              }
+            },
+            "方角:東": {
+              "races": 688,
+              "win_rates": {
+                "1": 52.3,
+                "2": 17.4,
+                "3": 12.4,
+                "4": 10.5,
+                "5": 5.1,
+                "6": 2.3
+              },
+              "course1_range": [
+                48.6,
+                56.0
+              ],
+              "techniques": {
+                "逃げ": 48.7,
+                "差し": 18.3,
+                "まくり": 15.7,
+                "まくり差し": 8.3,
+                "抜き": 8.3,
+                "恵まれ": 0.7
+              }
+            },
+            "方角:無風": {
+              "races": 68,
+              "win_rates": {
+                "1": 75.0,
+                "2": 5.9,
+                "3": 11.8,
+                "4": 5.9,
+                "5": 1.5,
+                "6": 0.0
+              },
+              "course1_range": [
+                63.6,
+                83.8
+              ],
+              "techniques": {
+                "逃げ": 73.5,
+                "差し": 2.9,
+                "まくり": 8.8,
+                "まくり差し": 7.4,
+                "抜き": 7.4
+              }
+            },
+            "方角:西": {
+              "races": 179,
+              "win_rates": {
+                "1": 55.3,
+                "2": 15.1,
+                "3": 15.1,
+                "4": 7.3,
+                "5": 4.5,
+                "6": 2.8
+              },
+              "course1_range": [
+                48.0,
+                62.4
+              ],
+              "techniques": {
+                "逃げ": 53.1,
+                "差し": 14.0,
+                "まくり": 14.5,
+                "まくり差し": 11.2,
+                "抜き": 6.1,
+                "恵まれ": 1.1
+              }
+            },
+            "波高:4cm以下": {
+              "races": 1910,
+              "win_rates": {
+                "1": 61.1,
+                "2": 13.0,
+                "3": 10.8,
+                "4": 8.8,
+                "5": 4.6,
+                "6": 1.7
+              },
+              "course1_range": [
+                58.9,
+                63.3
+              ],
+              "techniques": {
+                "逃げ": 58.5,
+                "差し": 12.7,
+                "まくり": 12.6,
+                "まくり差し": 9.1,
+                "抜き": 6.5,
+                "恵まれ": 0.6
+              }
+            },
+            "波高:5cm以上": {
+              "races": 394,
+              "win_rates": {
+                "1": 48.5,
+                "2": 15.7,
+                "3": 13.7,
+                "4": 13.7,
+                "5": 6.3,
+                "6": 2.0
+              },
+              "course1_range": [
+                43.6,
+                53.4
+              ],
+              "techniques": {
+                "逃げ": 44.9,
+                "差し": 15.5,
+                "まくり": 18.3,
+                "まくり差し": 11.9,
+                "抜き": 8.4,
+                "恵まれ": 1.0
+              }
+            },
+            "風向き:右横風": {
+              "races": 518,
+              "win_rates": {
+                "1": 62.7,
+                "2": 9.8,
+                "3": 10.0,
+                "4": 9.7,
+                "5": 6.0,
+                "6": 1.7
+              },
+              "course1_range": [
+                58.5,
+                66.8
+              ],
+              "techniques": {
+                "逃げ": 61.0,
+                "差し": 7.3,
+                "まくり": 13.5,
+                "まくり差し": 10.6,
+                "抜き": 6.8,
+                "恵まれ": 0.8
+              }
+            },
+            "風向き:向い風": {
+              "races": 555,
+              "win_rates": {
+                "1": 60.9,
+                "2": 11.0,
+                "3": 12.8,
+                "4": 9.0,
+                "5": 4.7,
+                "6": 1.6
+              },
+              "course1_range": [
+                56.8,
+                64.9
+              ],
+              "techniques": {
+                "逃げ": 58.4,
+                "差し": 12.1,
+                "まくり": 11.4,
+                "まくり差し": 11.9,
+                "抜き": 5.8,
+                "恵まれ": 0.5
+              }
+            },
+            "風向き:左横風": {
+              "races": 13,
+              "win_rates": {
+                "1": 30.8,
+                "2": 15.4,
+                "3": 23.1,
+                "4": 15.4,
+                "5": 7.7,
+                "6": 7.7
+              },
+              "course1_range": [
+                12.7,
+                57.6
+              ],
+              "techniques": {
+                "逃げ": 30.8,
+                "差し": 15.4,
+                "まくり": 38.5,
+                "まくり差し": 7.7,
+                "抜き": 7.7
+              }
+            },
+            "風向き:無風": {
+              "races": 68,
+              "win_rates": {
+                "1": 75.0,
+                "2": 5.9,
+                "3": 11.8,
+                "4": 5.9,
+                "5": 1.5,
+                "6": 0.0
+              },
+              "course1_range": [
+                63.6,
+                83.8
+              ],
+              "techniques": {
+                "逃げ": 73.5,
+                "差し": 2.9,
+                "まくり": 8.8,
+                "まくり差し": 7.4,
+                "抜き": 7.4
+              }
+            },
+            "風向き:追い風": {
+              "races": 1150,
+              "win_rates": {
+                "1": 55.7,
+                "2": 16.7,
+                "3": 11.0,
+                "4": 10.1,
+                "5": 4.7,
+                "6": 1.9
+              },
+              "course1_range": [
+                52.8,
+                58.5
+              ],
+              "techniques": {
+                "逃げ": 52.3,
+                "差し": 17.0,
+                "まくり": 14.6,
+                "まくり差し": 8.1,
+                "抜き": 7.4,
+                "恵まれ": 0.7
+              }
+            },
+            "風向きと風速:右横風 0〜2m": {
+              "races": 470,
+              "win_rates": {
+                "1": 62.6,
+                "2": 10.4,
+                "3": 10.0,
+                "4": 9.1,
+                "5": 6.0,
+                "6": 1.9
+              },
+              "course1_range": [
+                58.1,
+                66.8
+              ],
+              "techniques": {
+                "逃げ": 61.1,
+                "差し": 7.2,
+                "まくり": 13.8,
+                "まくり差し": 10.9,
+                "抜き": 6.2,
+                "恵まれ": 0.9
+              }
+            },
+            "風向きと風速:右横風 3〜4m": {
+              "races": 47,
+              "win_rates": {
+                "1": 66.0,
+                "2": 4.3,
+                "3": 8.5,
+                "4": 14.9,
+                "5": 6.4,
+                "6": 0.0
+              },
+              "course1_range": [
+                51.7,
+                77.8
+              ],
+              "techniques": {
+                "逃げ": 61.7,
+                "差し": 8.5,
+                "まくり": 10.6,
+                "まくり差し": 6.4,
+                "抜き": 12.8
+              }
+            },
+            "風向きと風速:右横風 5m以上": {
+              "races": 1,
+              "win_rates": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 100.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course1_range": [
+                0.0,
+                79.3
+              ],
+              "techniques": {
+                "まくり差し": 100.0
+              }
+            },
+            "風向きと風速:向い風 0〜2m": {
+              "races": 156,
+              "win_rates": {
+                "1": 67.9,
+                "2": 9.6,
+                "3": 10.9,
+                "4": 8.3,
+                "5": 3.2,
+                "6": 0.0
+              },
+              "course1_range": [
+                60.3,
+                74.8
+              ],
+              "techniques": {
+                "逃げ": 64.1,
+                "差し": 12.2,
+                "まくり": 7.1,
+                "まくり差し": 8.3,
+                "抜き": 7.7,
+                "恵まれ": 0.6
+              }
+            },
+            "風向きと風速:向い風 3〜4m": {
+              "races": 253,
+              "win_rates": {
+                "1": 63.2,
+                "2": 10.3,
+                "3": 14.2,
+                "4": 7.1,
+                "5": 3.2,
+                "6": 2.0
+              },
+              "course1_range": [
+                57.1,
+                68.9
+              ],
+              "techniques": {
+                "逃げ": 61.3,
+                "差し": 10.3,
+                "まくり": 10.7,
+                "まくり差し": 12.3,
+                "抜き": 5.5
+              }
+            },
+            "風向きと風速:向い風 5m以上": {
+              "races": 146,
+              "win_rates": {
+                "1": 49.3,
+                "2": 13.7,
+                "3": 12.3,
+                "4": 13.0,
+                "5": 8.9,
+                "6": 2.7
+              },
+              "course1_range": [
+                41.3,
+                57.3
+              ],
+              "techniques": {
+                "逃げ": 47.3,
+                "差し": 15.1,
+                "まくり": 17.1,
+                "まくり差し": 15.1,
+                "抜き": 4.1,
+                "恵まれ": 1.4
+              }
+            },
+            "風向きと風速:左横風 0〜2m": {
+              "races": 13,
+              "win_rates": {
+                "1": 30.8,
+                "2": 15.4,
+                "3": 23.1,
+                "4": 15.4,
+                "5": 7.7,
+                "6": 7.7
+              },
+              "course1_range": [
+                12.7,
+                57.6
+              ],
+              "techniques": {
+                "逃げ": 30.8,
+                "差し": 15.4,
+                "まくり": 38.5,
+                "まくり差し": 7.7,
+                "抜き": 7.7
+              }
+            },
+            "風向きと風速:無風 0〜2m": {
+              "races": 68,
+              "win_rates": {
+                "1": 75.0,
+                "2": 5.9,
+                "3": 11.8,
+                "4": 5.9,
+                "5": 1.5,
+                "6": 0.0
+              },
+              "course1_range": [
+                63.6,
+                83.8
+              ],
+              "techniques": {
+                "逃げ": 73.5,
+                "差し": 2.9,
+                "まくり": 8.8,
+                "まくり差し": 7.4,
+                "抜き": 7.4
+              }
+            },
+            "風向きと風速:追い風 0〜2m": {
+              "races": 265,
+              "win_rates": {
+                "1": 61.9,
+                "2": 16.6,
+                "3": 9.4,
+                "4": 8.3,
+                "5": 3.4,
+                "6": 0.4
+              },
+              "course1_range": [
+                55.9,
+                67.5
+              ],
+              "techniques": {
+                "逃げ": 59.6,
+                "差し": 15.5,
+                "まくり": 12.1,
+                "まくり差し": 7.2,
+                "抜き": 4.9,
+                "恵まれ": 0.8
+              }
+            },
+            "風向きと風速:追い風 3〜4m": {
+              "races": 638,
+              "win_rates": {
+                "1": 56.0,
+                "2": 16.6,
+                "3": 10.3,
+                "4": 9.2,
+                "5": 5.2,
+                "6": 2.7
+              },
+              "course1_range": [
+                52.1,
+                59.8
+              ],
+              "techniques": {
+                "逃げ": 52.5,
+                "差し": 18.0,
+                "まくり": 13.9,
+                "まくり差し": 7.8,
+                "抜き": 7.1,
+                "恵まれ": 0.6
+              }
+            },
+            "風向きと風速:追い風 5m以上": {
+              "races": 247,
+              "win_rates": {
+                "1": 48.2,
+                "2": 17.0,
+                "3": 14.2,
+                "4": 14.2,
+                "5": 4.9,
+                "6": 1.6
+              },
+              "course1_range": [
+                42.0,
+                54.4
+              ],
+              "techniques": {
+                "逃げ": 43.7,
+                "差し": 15.8,
+                "まくり": 19.0,
+                "まくり差し": 9.7,
+                "抜き": 10.9,
+                "恵まれ": 0.8
+              }
+            },
+            "風速:0〜2m": {
+              "races": 972,
+              "win_rates": {
+                "1": 63.7,
+                "2": 11.7,
+                "3": 10.3,
+                "4": 8.6,
+                "5": 4.5,
+                "6": 1.1
+              },
+              "course1_range": [
+                60.6,
+                66.6
+              ],
+              "techniques": {
+                "逃げ": 61.6,
+                "差し": 10.1,
+                "まくり": 12.2,
+                "まくり差し": 9.2,
+                "抜き": 6.2,
+                "恵まれ": 0.7
+              }
+            },
+            "風速:3〜4m": {
+              "races": 938,
+              "win_rates": {
+                "1": 58.4,
+                "2": 14.3,
+                "3": 11.3,
+                "4": 9.0,
+                "5": 4.7,
+                "6": 2.3
+              },
+              "course1_range": [
+                55.2,
+                61.5
+              ],
+              "techniques": {
+                "逃げ": 55.3,
+                "差し": 15.5,
+                "まくり": 12.9,
+                "まくり差し": 9.0,
+                "抜き": 6.9,
+                "恵まれ": 0.4
+              }
+            },
+            "風速:5m以上": {
+              "races": 394,
+              "win_rates": {
+                "1": 48.5,
+                "2": 15.7,
+                "3": 13.7,
+                "4": 13.7,
+                "5": 6.3,
+                "6": 2.0
+              },
+              "course1_range": [
+                43.6,
+                53.4
+              ],
+              "techniques": {
+                "逃げ": 44.9,
+                "差し": 15.5,
+                "まくり": 18.3,
+                "まくり差し": 11.9,
+                "抜き": 8.4,
+                "恵まれ": 1.0
+              }
+            }
+          },
+          "source": "https://www1.mbrace.or.jp/od2/",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "公式競走成績から自作集計。対象日より前の過去365日。風と波は各レースの公式記録"
+        },
+        "wind_match": {
+          "status": "derived",
+          "value": {
+            "wind": "北東 5m",
+            "relation": "追い風",
+            "condition": "風向きと風速:追い風 5m以上",
+            "races": 247,
+            "win_rates": {
+              "1": 48.2,
+              "2": 17.0,
+              "3": 14.2,
+              "4": 14.2,
+              "5": 4.9,
+              "6": 1.6
+            },
+            "course1_range": [
+              42.0,
+              54.4
+            ],
+            "techniques": {
+              "逃げ": 43.7,
+              "差し": 15.8,
+              "まくり": 19.0,
+              "まくり差し": 9.7,
+              "抜き": 10.9,
+              "恵まれ": 0.8
+            },
+            "course1_overall": 58.9,
+            "course1_difference": -10.7,
+            "verdict": "1コースが普段より弱い"
+          },
+          "source": "https://www1.mbrace.or.jp/od2/",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "展示時の風(レース中の風ではない)に合う過去の傾向。course1_range は1コース1着率の95%区間"
+        },
+        "scratched": {
+          "status": "derived",
+          "value": [],
+          "source": "https://www.boatrace.jp/owpc/pc/race/odds3t?hd=20261230&jcd=20&rno=1",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "根拠: 結果の着順。空なら欠場なし"
+        },
+        "venue_course_stats": {
+          "status": "derived",
+          "value": {
+            "races": 2304,
+            "from": "2026-01-01",
+            "to": "2026-12-29",
+            "courses": {
+              "1": {
+                "starts": 2297,
+                "win_rate": 59.1,
+                "top2_rate": 76.7,
+                "top3_rate": 85.4,
+                "wins": 1358,
+                "winning_techniques": {
+                  "逃げ": 1295,
+                  "抜き": 62,
+                  "恵まれ": 1
+                }
+              },
+              "2": {
+                "starts": 2297,
+                "win_rate": 13.5,
+                "top2_rate": 38.7,
+                "top3_rate": 58.5,
+                "wins": 310,
+                "winning_techniques": {
+                  "差し": 202,
+                  "まくり": 78,
+                  "抜き": 23,
+                  "恵まれ": 7
+                }
+              },
+              "3": {
+                "starts": 2295,
+                "win_rate": 11.3,
+                "top2_rate": 35.6,
+                "top3_rate": 56.6,
+                "wins": 260,
+                "winning_techniques": {
+                  "差し": 27,
+                  "まくり": 119,
+                  "まくり差し": 80,
+                  "抜き": 32,
+                  "恵まれ": 2
+                }
+              },
+              "4": {
+                "starts": 2302,
+                "win_rate": 9.6,
+                "top2_rate": 27.4,
+                "top3_rate": 46.0,
+                "wins": 222,
+                "winning_techniques": {
+                  "差し": 58,
+                  "まくり": 85,
+                  "まくり差し": 53,
+                  "抜き": 23,
+                  "恵まれ": 3
+                }
+              },
+              "5": {
+                "starts": 2304,
+                "win_rate": 4.9,
+                "top2_rate": 15.3,
+                "top3_rate": 33.6,
+                "wins": 113,
+                "winning_techniques": {
+                  "差し": 9,
+                  "まくり": 15,
+                  "まくり差し": 74,
+                  "抜き": 15
+                }
+              },
+              "6": {
+                "starts": 2281,
+                "win_rate": 1.8,
+                "top2_rate": 7.0,
+                "top3_rate": 20.9,
+                "wins": 41,
+                "winning_techniques": {
+                  "差し": 8,
+                  "まくり": 15,
+                  "まくり差し": 13,
+                  "抜き": 3,
+                  "恵まれ": 2
+                }
+              }
+            }
+          },
+          "source": "https://www1.mbrace.or.jp/od2/",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "公式競走成績から自作集計。対象日より前の過去365日"
+        },
+        "racer_techniques": {
+          "status": "derived",
+          "value": {
+            "1": {
+              "1": {
+                "starts": 12,
+                "fl": 0,
+                "won_by": {
+                  "逃げ": 4,
+                  "抜き": 1
+                },
+                "lost_to": {
+                  "まくり": 4,
+                  "抜き": 2,
+                  "まくり差し": 1
+                },
+                "average_st": 0.134,
+                "win_rate": 41.7,
+                "top2_rate": 66.7,
+                "top3_rate": 66.7
+              },
+              "2": {
+                "starts": 20,
+                "fl": 0,
+                "won_by": {
+                  "差し": 2
+                },
+                "lost_to": {},
+                "average_st": 0.17,
+                "win_rate": 10.0,
+                "top2_rate": 35.0,
+                "top3_rate": 40.0
+              },
+              "3": {
+                "starts": 12,
+                "fl": 2,
+                "won_by": {
+                  "まくり差し": 1
+                },
+                "lost_to": {},
+                "average_st": 0.178,
+                "win_rate": 8.3,
+                "top2_rate": 33.3,
+                "top3_rate": 58.3
+              },
+              "4": {
+                "starts": 34,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 1
+                },
+                "lost_to": {},
+                "average_st": 0.174,
+                "win_rate": 2.9,
+                "top2_rate": 8.8,
+                "top3_rate": 20.6
+              },
+              "5": {
+                "starts": 43,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.172,
+                "win_rate": 0.0,
+                "top2_rate": 11.6,
+                "top3_rate": 25.6
+              },
+              "6": {
+                "starts": 44,
+                "fl": 0,
+                "won_by": {
+                  "まくり差し": 1
+                },
+                "lost_to": {},
+                "average_st": 0.211,
+                "win_rate": 2.3,
+                "top2_rate": 4.5,
+                "top3_rate": 13.6
+              }
+            },
+            "2": {
+              "1": {
+                "starts": 26,
+                "fl": 1,
+                "won_by": {
+                  "逃げ": 8,
+                  "恵まれ": 1
+                },
+                "lost_to": {
+                  "差し": 4,
+                  "抜き": 2,
+                  "まくり差し": 5,
+                  "まくり": 6
+                },
+                "average_st": 0.169,
+                "win_rate": 34.6,
+                "top2_rate": 53.8,
+                "top3_rate": 61.5
+              },
+              "2": {
+                "starts": 22,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 1
+                },
+                "lost_to": {},
+                "average_st": 0.186,
+                "win_rate": 4.5,
+                "top2_rate": 18.2,
+                "top3_rate": 27.3
+              },
+              "3": {
+                "starts": 33,
+                "fl": 0,
+                "won_by": {
+                  "差し": 1,
+                  "まくり": 1
+                },
+                "lost_to": {},
+                "average_st": 0.163,
+                "win_rate": 6.1,
+                "top2_rate": 18.2,
+                "top3_rate": 30.3
+              },
+              "4": {
+                "starts": 28,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.164,
+                "win_rate": 0.0,
+                "top2_rate": 14.3,
+                "top3_rate": 32.1
+              },
+              "5": {
+                "starts": 33,
+                "fl": 0,
+                "won_by": {
+                  "抜き": 1
+                },
+                "lost_to": {},
+                "average_st": 0.173,
+                "win_rate": 3.0,
+                "top2_rate": 6.1,
+                "top3_rate": 24.2
+              },
+              "6": {
+                "starts": 25,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.188,
+                "win_rate": 0.0,
+                "top2_rate": 4.0,
+                "top3_rate": 16.0
+              }
+            },
+            "3": {
+              "1": {
+                "starts": 11,
+                "fl": 0,
+                "won_by": {
+                  "逃げ": 1
+                },
+                "lost_to": {
+                  "まくり差し": 3,
+                  "差し": 1,
+                  "まくり": 6
+                },
+                "average_st": 0.181,
+                "win_rate": 9.1,
+                "top2_rate": 18.2,
+                "top3_rate": 36.4
+              },
+              "2": {
+                "starts": 24,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.227,
+                "win_rate": 0.0,
+                "top2_rate": 16.7,
+                "top3_rate": 29.2
+              },
+              "3": {
+                "starts": 25,
+                "fl": 1,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.185,
+                "win_rate": 0.0,
+                "top2_rate": 12.0,
+                "top3_rate": 24.0
+              },
+              "4": {
+                "starts": 28,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.205,
+                "win_rate": 0.0,
+                "top2_rate": 7.1,
+                "top3_rate": 25.0
+              },
+              "5": {
+                "starts": 25,
+                "fl": 1,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.201,
+                "win_rate": 0.0,
+                "top2_rate": 4.0,
+                "top3_rate": 12.0
+              },
+              "6": {
+                "starts": 37,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.225,
+                "win_rate": 0.0,
+                "top2_rate": 0.0,
+                "top3_rate": 10.8
+              }
+            },
+            "4": {
+              "1": {
+                "starts": 27,
+                "fl": 0,
+                "won_by": {
+                  "逃げ": 5
+                },
+                "lost_to": {
+                  "まくり": 6,
+                  "差し": 7,
+                  "まくり差し": 8,
+                  "抜き": 1
+                },
+                "average_st": 0.135,
+                "win_rate": 18.5,
+                "top2_rate": 51.9,
+                "top3_rate": 70.4
+              },
+              "2": {
+                "starts": 36,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.151,
+                "win_rate": 0.0,
+                "top2_rate": 22.2,
+                "top3_rate": 58.3
+              },
+              "3": {
+                "starts": 40,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 4
+                },
+                "lost_to": {},
+                "average_st": 0.153,
+                "win_rate": 10.0,
+                "top2_rate": 27.5,
+                "top3_rate": 52.5
+              },
+              "4": {
+                "starts": 36,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 1
+                },
+                "lost_to": {},
+                "average_st": 0.186,
+                "win_rate": 2.8,
+                "top2_rate": 16.7,
+                "top3_rate": 25.0
+              },
+              "5": {
+                "starts": 37,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.178,
+                "win_rate": 0.0,
+                "top2_rate": 8.1,
+                "top3_rate": 18.9
+              },
+              "6": {
+                "starts": 29,
+                "fl": 0,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.232,
+                "win_rate": 0.0,
+                "top2_rate": 3.4,
+                "top3_rate": 20.7
+              }
+            },
+            "5": {
+              "1": {
+                "starts": 25,
+                "fl": 0,
+                "won_by": {
+                  "逃げ": 12
+                },
+                "lost_to": {
+                  "抜き": 2,
+                  "差し": 3,
+                  "まくり": 7,
+                  "まくり差し": 1
+                },
+                "average_st": 0.166,
+                "win_rate": 48.0,
+                "top2_rate": 68.0,
+                "top3_rate": 76.0
+              },
+              "2": {
+                "starts": 35,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 3,
+                  "差し": 4
+                },
+                "lost_to": {},
+                "average_st": 0.196,
+                "win_rate": 20.0,
+                "top2_rate": 42.9,
+                "top3_rate": 60.0
+              },
+              "3": {
+                "starts": 33,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 4,
+                  "差し": 1
+                },
+                "lost_to": {},
+                "average_st": 0.165,
+                "win_rate": 15.2,
+                "top2_rate": 42.4,
+                "top3_rate": 60.6
+              },
+              "4": {
+                "starts": 34,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 3,
+                  "差し": 2,
+                  "抜き": 1,
+                  "まくり差し": 1
+                },
+                "lost_to": {},
+                "average_st": 0.183,
+                "win_rate": 20.6,
+                "top2_rate": 26.5,
+                "top3_rate": 44.1
+              },
+              "5": {
+                "starts": 35,
+                "fl": 0,
+                "won_by": {
+                  "まくり差し": 2
+                },
+                "lost_to": {},
+                "average_st": 0.187,
+                "win_rate": 5.7,
+                "top2_rate": 17.1,
+                "top3_rate": 34.3
+              },
+              "6": {
+                "starts": 25,
+                "fl": 0,
+                "won_by": {
+                  "まくり": 1
+                },
+                "lost_to": {},
+                "average_st": 0.201,
+                "win_rate": 4.0,
+                "top2_rate": 12.0,
+                "top3_rate": 28.0
+              }
+            },
+            "6": {
+              "6": {
+                "starts": 28,
+                "fl": 1,
+                "won_by": {},
+                "lost_to": {},
+                "average_st": 0.222,
+                "win_rate": 0.0,
+                "top2_rate": 3.6,
+                "top3_rate": 3.6
+              }
+            }
+          },
+          "source": "https://www1.mbrace.or.jp/od2/",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "全国24場の公式競走成績から自作集計。進入コース別。対象日より前の過去365日"
+        },
+        "extra_rates": {
+          "status": "verified",
+          "value": {
+            "1": {
+              "registration": "5398",
+              "weight": 52.4,
+              "motor_no": 52,
+              "boat_no": 74,
+              "boat_2rate": 33.86,
+              "weight_adjustment": 0,
+              "national_3rate": 22.22,
+              "local_3rate": 25.37,
+              "motor_3rate": 73.33,
+              "boat_3rate": 55.12
+            },
+            "2": {
+              "registration": "4864",
+              "weight": 51.5,
+              "motor_no": 14,
+              "boat_no": 53,
+              "boat_2rate": 39.13,
+              "weight_adjustment": 0.5,
+              "national_3rate": 30.59,
+              "local_3rate": 23.81,
+              "motor_3rate": 57.89,
+              "boat_3rate": 60
+            },
+            "3": {
+              "registration": "5358",
+              "weight": 48.9,
+              "motor_no": 32,
+              "boat_no": 69,
+              "boat_2rate": 31.93,
+              "weight_adjustment": 0,
+              "national_3rate": 23.85,
+              "local_3rate": 7.69,
+              "motor_3rate": 71.43,
+              "boat_3rate": 42.86
+            },
+            "4": {
+              "registration": "4697",
+              "weight": 50.5,
+              "motor_no": 25,
+              "boat_no": 41,
+              "boat_2rate": 45.71,
+              "weight_adjustment": 1.5,
+              "national_3rate": 45.1,
+              "local_3rate": 40.63,
+              "motor_3rate": 65.22,
+              "boat_3rate": 54.29
+            },
+            "5": {
+              "registration": "5198",
+              "weight": 46,
+              "motor_no": 56,
+              "boat_no": 63,
+              "boat_2rate": 29.51,
+              "weight_adjustment": 1,
+              "national_3rate": 57.3,
+              "local_3rate": 46.15,
+              "motor_3rate": 38.89,
+              "boat_3rate": 43.44
+            },
+            "6": {
+              "registration": "5492",
+              "weight": 52.2,
+              "motor_no": 18,
+              "boat_no": 48,
+              "boat_2rate": 40.35,
+              "weight_adjustment": 0,
+              "national_3rate": 4,
+              "local_3rate": 0,
+              "motor_3rate": 69.57,
+              "boat_3rate": 57.02
+            }
+          },
+          "source": "https://raw.githubusercontent.com/BoatraceOpenAPI/api/gh-pages/docs/v1/",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "公式番組表+Open API(非公式)"
+        },
+        "course_fixed": {
+          "status": "verified",
+          "value": false,
+          "source": "https://www1.mbrace.or.jp/od2/",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "公式番組表の見出し"
+        },
+        "field_ranks": {
+          "status": "derived",
+          "value": {
+            "exhibition_time": {
+              "1": 1,
+              "2": 4,
+              "3": 3,
+              "4": 2,
+              "5": 6,
+              "6": 4
+            },
+            "lap_time": {
+              "1": 2,
+              "2": 3,
+              "3": 6,
+              "4": 4,
+              "5": 5,
+              "6": 1
+            },
+            "turn_time": {
+              "1": 2,
+              "2": 4,
+              "3": 5,
+              "4": 6,
+              "5": 1,
+              "6": 2
+            },
+            "straight_time": {
+              "1": 1,
+              "2": 6,
+              "3": 5,
+              "4": 4,
+              "5": 3,
+              "6": 2
+            },
+            "national_win": {
+              "1": 4,
+              "2": 3,
+              "3": 5,
+              "4": 2,
+              "5": 1,
+              "6": 6
+            },
+            "local_win": {
+              "1": 4,
+              "2": 3,
+              "3": 5,
+              "4": 2,
+              "5": 1,
+              "6": 6
+            },
+            "average_st": {
+              "1": 3,
+              "2": 1,
+              "3": 5,
+              "4": 1,
+              "5": 4
+            },
+            "motor_2rate": {
+              "1": 2,
+              "2": 4,
+              "3": 1,
+              "4": 5,
+              "5": 6,
+              "6": 3
+            },
+            "boat_2rate": {
+              "1": 4,
+              "2": 3,
+              "3": 5,
+              "4": 1,
+              "5": 6,
+              "6": 2
+            },
+            "ability": {
+              "1": 4,
+              "2": 3,
+              "3": 5,
+              "4": 2,
+              "5": 1
+            }
+          },
+          "source": "保存済みの各項目",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "6艇内の順位。同じ値は同順位"
+        },
+        "qualification_battle": {
+          "status": "missing",
+          "value": null,
+          "source": "https://www.wmb.jp/sp/index.php?page=raceinfo-tokutenrank",
+          "collected_at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "detail": "レース前に集めていないため計算しない"
+        }
+      },
+      "attempts": [
+        {
+          "at": "2027-01-01T16:52:29+09:00",
+          "phase": "archive",
+          "statuses": {
+            "entry": "verified",
+            "racer_stats": "verified",
+            "motor_rate": "verified",
+            "boat_rate": "verified",
+            "comments": "verified",
+            "leg_evaluation": "verified",
+            "meeting_results": "verified",
+            "reporter_prediction": "verified",
+            "course_stats": "verified",
+            "recent_national": "verified",
+            "recent_local": "verified",
+            "course_last10": "verified",
+            "score_rate": "verified",
+            "qualification_scenarios": "verified",
+            "motor_history": "verified",
+            "ability": "verified",
+            "expert_prediction": "verified",
+            "exhibition_time": "verified",
+            "lap_time": "verified",
+            "turn_time": "verified",
+            "straight_time": "verified",
+            "tilt": "verified",
+            "weight": "verified",
+            "parts": "verified",
+            "meeting_st": "verified",
+            "entry_order": "verified",
+            "exhibition_st": "verified",
+            "start_exhibition_evaluation": "derived",
+            "exhibition_weather": "verified",
+            "result": "verified",
+            "payout": "verified",
+            "race_weather": "verified",
+            "odds": "verified",
+            "stabilizer": "verified",
+            "new_propeller": "verified"
+          }
+        }
+      ],
+      "missing": [
+        "qualification_battle"
+      ],
+      "missing_rate": 0.0227
+    }
+  },
+  "meeting_status": "held",
+  "updated_at": "2027-01-01T16:52:29+09:00"
+}
