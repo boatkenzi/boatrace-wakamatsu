@@ -66,5 +66,6 @@ class Rules(unittest.TestCase):
         e,_,_=W.roster(W.soup(F.entry_page()));r,p=W.score(W.soup(F.entry_page()),e);reg={k:x['registration'] for k,x in e.items()};points={str(i):{'rate':5.0 if i<18 else 1.0} for i in range(40)}
         b=scoring.battle(4,{4:reg},{4:r},{4:p},points,True,False)['boats'];self.assertEqual(b['2']['label'],'安全圏');self.assertEqual(b['1']['label'],'届かない')
         points={str(i):{'rate':4.3} for i in range(40)};b=scoring.battle(4,{4:reg},{4:r},{4:p},points,True,False)['boats'];self.assertEqual((b['1']['label'],b['1']['condition'],b['1']['needed_points']),('勝負駆け','2着以内',7))
+        r['6']['rate']=None;p['6']=[{**x,'rate':None} for x in p['6']];self.assertEqual(scoring.battle(4,{4:reg},{4:r},{4:p},points,True,False)['boats']['6']['label'],'対象外')
 
 if __name__=='__main__': unittest.main()
