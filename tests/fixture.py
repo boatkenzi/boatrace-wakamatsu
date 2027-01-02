@@ -19,7 +19,7 @@ def rosters():
     return f'<table><thead><tr><th>記<br>者<br>印</th><th>枠</th><th>{WHO}</th>{th("F<br>L","平均<br>ST","全国","当地","早見")}</tr><tr><th>勝率<br>2連対率</th></tr></thead>{r}</table><h4>前日記者予想</h4>{f}'
 def motors():
     M=[(47,70.5,32,32.5,'乗りにくさが出ていた。','○○△'),(10,50.0,33,30.4,'試運転は伸びる。','○◎○'),(45,29.4,59,30.2,'チルト０度の方がいい。','◎○○'),(17,39.1,71,42.3,'出足はすごくいい。','◎○◎'),(12,37.5,56,29.6,'ペラをたたく。','○○◎'),(50,30.0,13,38.9,'チルト３度は伸びる。','○◎○')];r=''
-    for i,(n,a,b,c,t,e) in enumerate(M): r+=f'<tbody><tr><td></td><td>{i+1}</td>{prof(i)}<td><a href="https://info.wmb.jp/sp/motor.php?no={n}">{n}</a></td><td><a>{b}</a></td><td><div><span>前日</span><div>{t}</div><table></table></div></td><td><table><tr><td>出足：{e[0]}</td></tr><tr><td>伸足：{e[1]}</td></tr><tr><td>回足：{e[2]}</td></tr></table></td></tr><tr>{td(a,c)}</tr></tbody>'
+    for i,(n,a,b,c,t,e) in enumerate(M): r+=f'<tbody><tr><td></td><td>{i+1}</td>{prof(i)}<td><a href="https://info.wmb.jp/sp/motor.php?no={n}">{n}</a></td><td><a>{b}</a></td><td><div><span>前日</span><div>{t}</div><span>当日</span><div>当日{i+1}の感触。</div><table></table></div></td><td><table><tr><td>出足：{e[0]}</td></tr><tr><td>伸足：{e[1]}</td></tr><tr><td>回足：{e[2]}</td></tr></table></td></tr><tr>{td(a,c)}</tr></tbody>'
     j='<h4>JLCデータ予想</h4><table><tr><th>進入</th></tr><tr><td>１２３４５６</td></tr><tr><th>フォーカス</th><th>信頼度</th></tr><tr><td><ul><li>２ - ３ - ４</li><li>２ - ４ - ３</li></ul></td><td>80%</td></tr></table>'
     return f'<table><thead><tr><th>JLC印</th><th>枠</th><th>{WHO}</th>{th("モーター","ボート","選手コメント","モーター評価")}</tr><tr><th>No.<br>2連対率</th></tr></thead>{r}</table>{j}'
 def meetings():
@@ -67,3 +67,12 @@ def result_page(**k):
     o=[(1,'１','1\'48"5'),(0,'２','1\'50"3'),(2,'３','1\'51"6'),(3,'４','1\'52"7'),(4,'５',''),(5,'Ｆ','')];r=''
     for j,(i,f,t) in enumerate(o): r+=f'<tr><td>{f}</td><td>{i+1}</td><td><div><a href="{PROF}{P[i][1]}">{P[i][2]}</a><div>{t}</div></div></td>'+('<td rowspan=6><div>.07</div><div>.08<p>差 し</p></div><div>.05</div><div>.02</div><div>.05</div><div>F.01</div></td>' if not j else '')+'</tr>'
     return top(body=f'<table><tr>{th("着","枠","選手名<br>タイム","")}</tr>{r}</table><table><tr>{th("","払い戻し","人気")}</tr><tr><th>3連単</th>{td("２ - １ - ３","1,760円","7")}</tr><tr><th>2連単</th>{td("２ - １","970円","6")}</tr></table>{WEATHER}',**k)
+def timerank_page():
+    # 芦屋公式の前検表(2027-01-02実測)と同じ並び。開催日程の帯つき
+    days='<dl><dt>12</dt>'+''.join(f'<dd><span>{n}</span><span>{w}</span></dd>' for n,w in zip((27,28,29,30,31),'日月火水木'))+'<dt>1</dt><dd><span>1</span><span>金</span></dd></dl>'
+    head='<tr><th rowspan="2">順位</th><th rowspan="2">登番 / 級別<br>選手名</th><th colspan="2">モーター</th><th colspan="2">ボート</th><th rowspan="2">前検<br>タイム</th></tr><tr><th>番号</th><th>2連対率</th><th>番号</th><th>2連対率</th></tr>'
+    rows=''
+    for i in range(24):
+        g,r,n,b=P[i%6] if i<6 else ('B1',str(4000+i),'選手'+str(i),'福岡/福岡/30')
+        rows+=f'<tr>{td(i+1,f"{r} / {g} {n}",(47,10,45,17,12,50)[i] if i<6 else 10+i,"40.0%",100+i,"30.0%","6.7"+str(i%10))}</tr>'
+    return f'<html><body>{days}<table class="par-table01 group">{head}{rows}</table></body></html>'

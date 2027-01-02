@@ -280,3 +280,28 @@ def result(s, entry):
             combo=re.sub(r'[ー―−–]','-',tight(c[0]));yen=re.fullmatch(r'([\d,]+)円',tight(c[1]))
             if re.fullmatch(r'[1-6]-[1-6]-[1-6]',combo) and yen: pays.append({'combination':combo,'yen':int(yen[1].replace(',',''))})
     return need(out,'結果'),pays,tech,starts
+def pre_inspection(s, day):
+    """モーター抽選結果・前検タイムランキング -> {登録番号: 値}。
+
+    節の合間は表自体が表示されない(2027-01-02実測: 「次節開催までしばらくお待ちください」)。
+    開催日程の帯が読めるときは、対象日が期間内にあることも確かめる。
+    """
+    pairs=[];month=None
+    for e in s.find_all(['dt','dd']):
+        x=tight(e);h=re.fullmatch(r'(\d{1,2})/?',x) if e.name=='dt' else None
+        v=re.match(r'(\d{1,2})[日月火水木金土祝]',x) if e.name=='dd' else None
+        if h: month=int(h[1])
+        elif v and month: pairs.append((month,int(v[1])))
+        elif pairs: break
+    if pairs and (int(day[5:7]),int(day[8:10])) not in pairs: raise ValueError('前検タイムの開催期間に対象日がない')
+    t=next((t for t in s.find_all('table') if '前検' in head(t) and '順位' in head(t)),None)
+    if t is None: raise ValueError('前検タイム表がない(節の合間は表示されない)')
+    out={}
+    for r in rows_of(t):
+        c=cells(r)
+        if len(c)!=7: continue
+        m=re.match(r'(\d{4})\s*/\s*([AB][12])\s+(.+)',text(c[1]))
+        if not m: continue
+        out[m[1]]={'rank':number(c[0].get_text(),1,100),'name':clean(m[3]),'motor_no':number(c[2].get_text(),1,999),'motor_2rate':number(c[3].get_text(),0,100),'boat_no':number(c[4].get_text(),1,999),'boat_2rate':number(c[5].get_text(),0,100),'time':number(c[6].get_text(),5,9)}
+    if len(out)<18: raise ValueError('前検タイムが読めない')
+    return out

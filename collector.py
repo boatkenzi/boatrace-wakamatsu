@@ -9,18 +9,24 @@ import ability, extras, form, scoring, scratch, stats, wakamatsu, wind
 JST=timezone(timedelta(hours=9))
 HOME='https://www.wmb.jp/sp/'
 RANKING=HOME+'index.php?page=raceinfo-tokutenrank'
+TIMERANK=HOME+'index.php?page=raceinfo-timerank'
 NATIONAL='https://www.boatrace.jp/owpc/pc/race/'
 LANES=set(str(i) for i in range(1,7))
 COMBOS={'-'.join(x) for x in permutations('123456',3)}
 EARLY=('entry','racer_stats','motor_rate','comments','motor_history','ability','meeting_results','reporter_prediction','course_last10','course_stats','score_rate','qualification_scenarios')
 LATER=('meeting_st','exhibition_st','entry_order','exhibition_time','lap_time','turn_time','straight_time','tilt','parts','exhibition_weather','start_exhibition_evaluation','odds','result','payout','race_weather')
-VENUE_EARLY=('leg_evaluation','boat_rate','recent_national','recent_local')  # 芦屋にはない項目
+VENUE_EARLY=('leg_evaluation','boat_rate','recent_national','recent_local','motor_previous_evaluation','pre_inspection_time')  # 芦屋にはない項目と、大村に合わせて追加した項目
 SCORE=('qualification_battle',)  # 公式の早見と得点率ランキングから計算する
 WIND=('venue_wind_stats','wind_match')  # 風と波ごとの若松の傾向。wind_matchは展示の風と突き合わせた結果
 FORM=('period_stats',)  # 期間ごとのコース別成績
-VENUE_LATER=('scratched','weight','expert_prediction')
+VENUE_LATER=('scratched','weight','expert_prediction','exhibition_rating','latest_comments')
 FREEZE={'comments','leg_evaluation'}
 ALL=EARLY+LATER+extras.EXTRA+VENUE_EARLY+SCORE+WIND+FORM+VENUE_LATER
+# 若松公式に欄がなく取れない項目。推測で埋めず、missingのまま理由を記録する
+UNAVAILABLE={
+ 'motor_previous_evaluation':'若松公式のモーター履歴とモーター成績詳細に前節使用者と成績はある(motor_historyで収集)が、評価(グレード・短評)の欄がない(2027-01-02実測)',
+ 'exhibition_rating':'若松公式の直前情報表に展示評価列がない(展示タイム・一周・まわり足・直線のみ。2027-01-01収集分で確認)',
+}
 # レース前に出る項目だけを集めるモード。prefetchは前日の先取りで、朝の値で更新できる。
 EARLY_PHASES=('prefetch','morning')
 OK=('verified','derived','backup')
@@ -113,17 +119,23 @@ def local_race(page, d, day, race, phase, src, daily, done, later=True):
         wakamatsu.motor(s,e[0]);return s,h,e
     s,h,(entry,racers,marks)=view(page,label,race,'出走表',first)
     full=lambda v:'verified' if all(x is not None for x in v.values()) else 'partial'
-    def put(name,make,**kw):
+    def put(name,make,url=HOME,**kw):
         if name in done: return
-        try: v=make();field(d,name,v,HOME,phase,**{k:(x(v) if callable(x) else x) for k,x in kw.items()})
-        except Exception as e: failure(d,[name],HOME,phase,e)
+        try: v=make();field(d,name,v,url,phase,**{k:(x(v) if callable(x) else x) for k,x in kw.items()})
+        except Exception as e: failure(d,[name],url,phase,e)
     put('entry',lambda:entry,detail='公式番組表と登録番号を照合済み' if official else '公式番組表との照合は未完了')
     put('racer_stats',lambda:racers,detail='平均STの空欄は、公式で .00 と出る(集計できる出走がない)選手',status=lambda v:'verified' if all(x[n] is not None for x in v.values() for n in x if n!='average_st') else 'partial')
     motors,boats,base,today,legs,jlc=wakamatsu.motor(s,entry)
     put('motor_rate',lambda:motors,status=lambda v:'verified' if all(complete(x) for x in v.values()) else 'partial')
     put('boat_rate',lambda:boats,status=lambda v:'verified' if all(complete(x) for x in v.values()) else 'partial')
     put('comments',lambda:base,detail='前日コメント',status=lambda v:'verified' if all(v.values()) else 'partial')
+    if later:
+        def latest():
+            if not any(today.values()): raise ValueError('更新待ち: 当日コメント')
+            return today
+        put('latest_comments',latest,detail='当日コメント。ない艇は空欄。レース後に話した内容を含むことがある',status=lambda v:'verified' if all(v.values()) else 'partial')
     put('leg_evaluation',lambda:legs,detail='公式のモーター評価(出足・伸び足・回り足)',status=lambda v:'verified' if all(all(x.values()) for x in v.values()) else 'partial')
+    put('pre_inspection_time',lambda:pre_inspection_value(daily.get('pre'),entry,motors,daily.get('pre_error','')),url=TIMERANK,detail='モーター抽選結果・前検タイムランキング。登録番号・選手名・モーター番号を出走表と照合',status=lambda v:'verified' if all(x['time'] is not None for x in v.values()) else 'partial')
     put('meeting_results',lambda:wakamatsu.meeting(s,entry,daily['days'],day,race),detail='対象レースより前の結果だけを保存')
     put('reporter_prediction',lambda:{**wakamatsu.prediction(s),'marks':marks,'jlc_marks':jlc},detail='前日の記者予想とJLCデータ予想。marks は印の順で1が本命')
     def course():
@@ -337,6 +349,25 @@ def set_scratched(f, phase):
         have={k for k in v if not isinstance(v,dict) or v[k] is not None}
         if have>=LANES-set(boats): x['status']='derived' if n=='start_exhibition_evaluation' else 'verified';x['detail']=f'{"・".join(boats)}号艇は欠場'
 
+def pre_inspection_value(pre, entry, motors, pre_error=''):
+    """前検表を出走表に突き合わせる。登録番号・選手名・モーター番号が合わない値は使わない。"""
+    if not pre: raise ValueError(pre_error or '前検タイム未取得')
+    out={}
+    for k,e in entry.items():
+        v=pre.get(e['registration'])
+        if not v: raise ValueError('対象選手が前検表にいない')
+        if compact(v['name'])!=compact(e['name']): raise ValueError('前検表の選手名が出走表と違う')
+        no=(motors.get(k) or {}).get('no')
+        if no is not None and v['motor_no']!=no: raise ValueError('前検表のモーター番号が出走表と違う')
+        out[k]=v
+    return out
+
+def set_unavailable(f, phase):
+    """公式に欄がない項目を、missingのまま理由つきで記録する。値があるときは消さない。"""
+    for name,why in UNAVAILABLE.items():
+        if (f.get(name) or {}).get('value') is None:
+            f.pop(name,None);failure(f,[name],HOME,phase,why)
+
 def results_with_weather(day):
     """競走成績を1回だけ取り、風と波も一緒に保存する。"""
     text=stats.download('K',day)
@@ -395,6 +426,11 @@ def main():
         if a.phase in EARLY_PHASES+('live',) and daily:
             try: snap=ranking(page)
             except Exception as e: print('得点率ランキングの取得失敗:',str(e)[:120])
+        if daily and a.phase!='night':
+            try:
+                page.goto(TIMERANK,wait_until='load',timeout=30000);time.sleep(1)
+                daily['pre']=wakamatsu.pre_inspection(wakamatsu.soup(page.content()),a.date)
+            except Exception as e: daily['pre_error']=str(e)[:200];print('前検タイムの取得失敗:',daily['pre_error'])
         races=[a.race] if a.race else list(range(1,13))
         if a.unfinished: races=[r for r in races if unfinished(doc,r)];print('取り直すレース:',races or 'なし')
         for race in races:
@@ -426,7 +462,7 @@ def main():
                     if filled: print(f'{race}R Open APIで補完:',', '.join(filled))
             except Exception as e: print(f'{race}R 展示の予備: {str(e)[:180]}')
             set_ability(rec['fields'],index,a.phase)
-            set_wind(rec['fields'],breeze,a.phase);set_scratched(rec['fields'],a.phase);form.apply(rec['fields'],history,a.date,'20',a.phase,field,failure)
+            set_wind(rec['fields'],breeze,a.phase);set_scratched(rec['fields'],a.phase);form.apply(rec['fields'],history,a.date,'20',a.phase,field,failure);set_unavailable(rec['fields'],a.phase)
             try: extras.apply(rec['fields'],race,a.phase,src,venue,history,a.date,field)
             except Exception as e: print(f'{race}R 追加項目: {str(e)[:180]}')
             rec['attempts'].append({'at':now(),'phase':a.phase,'statuses':{k:v['status'] for k,v in new.items()}})

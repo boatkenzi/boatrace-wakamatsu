@@ -16,6 +16,18 @@ class Read(unittest.TestCase):
         self.assertEqual(self.r['1'],{'average_st':.18,'national_win':3.85,'national_2rate':16.4,'local_win':4.64,'local_2rate':27.2,'f_l':''});self.assertIsNone(self.r['6']['average_st']);self.assertEqual(self.m['2'],2)
     def test_motor(self):
         m,b,c,t,l,_=W.motor(self.s,self.e);self.assertEqual(m['1'],{'no':47,'two_rate':70.5});self.assertEqual(b['4'],{'no':71,'two_rate':42.3});self.assertEqual(c['5'],'ペラをたたく。');self.assertEqual(l['1'],{'出足':'○','伸び足':'○','回り足':'△'})
+        self.assertEqual(t['1'],'当日1の感触。');self.assertEqual(t['6'],'当日6の感触。')
+    def test_pre_inspection(self):
+        pre=W.pre_inspection(W.soup(F.timerank_page()),'2026-12-30')
+        self.assertEqual(pre['4487'],{'rank':1,'name':'三原 司','motor_no':47,'motor_2rate':40.0,'boat_no':100,'boat_2rate':30.0,'time':6.7})
+        m,_,_,_,_,_=W.motor(self.s,self.e)
+        self.assertEqual(C.pre_inspection_value(pre,self.e,m)['3']['time'],6.72)
+        m['3']['no']=99
+        with self.assertRaises(ValueError): C.pre_inspection_value(pre,self.e,m)
+        with self.assertRaises(ValueError): C.pre_inspection_value(None,self.e,m,'前検タイム表がない')
+        # 開催期間に対象日がない表と、節の合間で表がないページは使わない
+        with self.assertRaises(ValueError): W.pre_inspection(W.soup(F.timerank_page()),'2027-01-10')
+        with self.assertRaises(ValueError): W.pre_inspection(W.soup('<html><body>次節開催までしばらくお待ちください</body></html>'),'2027-01-02')
     def test_meeting_keeps_only_earlier_races(self):
         x=W.meeting(self.s,self.e,self.days,'2026-12-29',11)['1'];self.assertEqual([(y['day'],y['race'],y['finish']) for y in x],[('20261227',1,'3'),('20261228',1,'5'),('20261228',10,'5'),('20261229',4,'2')])
         x=W.meeting(self.s,self.e,self.days,'2026-12-31',2)['1'];self.assertEqual(x[-1]['st'],'F.01');self.assertEqual(len(x),5)
@@ -50,7 +62,17 @@ class Read(unittest.TestCase):
             with self.assertRaises(ValueError): f(W.soup(p),e)
 
 class Rules(unittest.TestCase):
-    def test_items_are_unique(self): self.assertEqual(len(C.ALL),len(set(C.ALL)))
+    def test_items_are_unique(self):
+        self.assertEqual(len(C.ALL),len(set(C.ALL)));self.assertEqual(len(C.ALL),49)
+        for name in ('motor_previous_evaluation','pre_inspection_time','exhibition_rating','latest_comments','boat_rate','recent_national','recent_local','weight'):
+            self.assertIn(name,C.ALL)
+    def test_unavailable_items_stay_missing_with_reason(self):
+        f={}
+        C.set_unavailable(f,'archive')
+        for name in ('motor_previous_evaluation','exhibition_rating'):
+            self.assertEqual(f[name]['status'],'missing');self.assertIsNone(f[name]['value']);self.assertTrue(f[name]['detail'])
+        f['exhibition_rating']={'status':'verified','value':{'1':7},'phase':'archive'}
+        C.set_unavailable(f,'archive');self.assertEqual(f['exhibition_rating']['status'],'verified')
     def test_early_values_are_kept(self):
         old={'comments':{'status':'verified','value':'朝','phase':'morning'}};self.assertEqual(C.merge(old,{'comments':{'status':'verified','value':'後','phase':'archive'}},'archive')['comments']['value'],'朝')
         old={'score_rate':{'status':'verified','value':1,'phase':'morning'}};self.assertEqual(C.merge(old,{'score_rate':{'status':'verified','value':2,'phase':'live'}},'live')['score_rate']['value'],2)
